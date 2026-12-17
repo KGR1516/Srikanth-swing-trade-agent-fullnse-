@@ -1,111 +1,110 @@
-# Swing Trade Agent — setups for the session after 2026-12-16
+# Swing Trade Agent — setups for the session after 2026-12-17
 
-_Generated 2026-12-16 21:06 IST · Universe: Full NSE (2444 stocks) · Capital ₹500,000_
+_Generated 2026-12-17 16:43 IST · Universe: Full NSE (2445 stocks) · Capital ₹500,000_
 
-**Morning run 21:05 IST — setups from the 2026-12-16 close, with live status today**
+**Morning run 16:43 IST — setups from the 2026-12-17 close, with live status today**
 
 ## Market regime: 🟡 NEUTRAL (risk × 0.5)
 
-- Nifty 50: 25,666.70 (+1.10% 20D)
+- Nifty 50: 25,660.25 (+1.71% 20D)
 - Nifty above 50-EMA, above 200-EMA; 50-EMA rising.
 - Breadth: 45% of universe above 50-EMA.
 - Neutral regime → position risk halved.
-- Verdicts: BUY NOW 6 · BUY 0 · WATCH 24 · AVOID 0 · SKIP 986
+- Verdicts: BUY NOW 6 · BUY 0 · WATCH 24 · AVOID 0 · SKIP 980
 
 ## Next-session setups (6)
 
 | # | Symbol | Action | Setup | Grade | Close | Entry ≥ | Don't chase > | Stop | Stop % | T1 (R) | T2 (R) | Qty | At risk | Score |
 |---:|---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | **APOLLOHOSP** | BUY NOW | Pre-Breakout | — | 9,566.00 | 9,663.05 | 9,856.30 | 9,392.30 | 2.8% | 10,204.55 (2R) | 10,475.30 (3R) | 7 | ₹1,895 | 94 |
-| 2 | **EICHERMOT** | BUY NOW | Pre-Breakout | — | 8,430.00 | 8,543.30 | 8,714.15 | 8,268.85 | 3.2% | 9,092.20 (2R) | 9,366.65 (3R) | 8 | ₹2,196 | 94 |
-| 3 | **GLENMARK** | BUY NOW | Breakout | Unconfirmed | 3,125.20 | 3,151.75 | 3,214.75 | 3,010.40 | 4.5% | 3,434.45 (2R) | 3,575.80 (3R) | 17 | ₹2,403 | 93 |
-| 4 | **CHOICEIN** | BUY NOW | Breakout | Unconfirmed | 789.85 | 806.70 | 822.80 | 781.25 | 3.1% | 857.60 (2R) | 883.05 (3R) | 92 | ₹2,341 | 89 |
-| 5 | **FSL** | BUY NOW | Pre-Breakout | — | 299.55 | 303.55 | 309.60 | 289.35 | 4.7% | 331.95 (2R) | 346.15 (3R) | 176 | ₹2,499 | 88 |
-| 6 | **UNOMINDA** | BUY NOW | Pre-Breakout | — | 1,441.10 | 1,480.00 | 1,509.60 | 1,416.00 | 4.3% | 1,608.00 (2R) | 1,672.00 (3R) | 39 | ₹2,496 | 88 |
+| 1 | **APLLTD** | BUY NOW | Breakout | Unconfirmed | 1,125.70 | 1,135.75 | 1,158.45 | 1,078.65 | 5.0% | 1,249.95 (2R) | 1,307.05 (3R) | 43 | ₹2,455 | 97 |
+| 2 | **INDGN** | BUY NOW | Pre-Breakout | — | 709.40 | 716.50 | 730.80 | 685.60 | 4.3% | 778.30 (2R) | 809.20 (3R) | 80 | ₹2,472 | 95 |
+| 3 | **KPRMILL** | BUY NOW | Pre-Breakout | — | 1,258.20 | 1,281.00 | 1,306.60 | 1,221.35 | 4.7% | 1,400.30 (2R) | 1,459.95 (3R) | 41 | ₹2,446 | 94 |
+| 4 | **MARICO** | BUY NOW | Pre-Breakout | — | 957.35 | 962.75 | 982.00 | 935.60 | 2.8% | 1,017.05 (2R) | 1,044.20 (3R) | 77 | ₹2,091 | 92 |
+| 5 | **NYKAA** | BUY NOW | Pre-Breakout | — | 379.10 | 385.60 | 393.30 | 370.55 | 3.9% | 415.70 (2R) | 430.75 (3R) | 166 | ₹2,498 | 89 |
+| 6 | **GROWW** | BUY NOW | Pre-Breakout | — | 236.02 | 243.60 | 248.45 | 232.80 | 4.4% | 265.20 (2R) | 276.00 (3R) | 231 | ₹2,495 | 88 |
 
 ### Live status today
 
-- **APOLLOHOSP** — Not triggered — needs ≥ 9,663.05 (now 9,566.00)
-- **EICHERMOT** — Not triggered — needs ≥ 8,543.30 (now 8,430.00)
-- **GLENMARK** — Not triggered — needs ≥ 3,151.75 (now 3,125.20)
-- **CHOICEIN** — Not triggered — needs ≥ 806.70 (now 789.85)
-- **FSL** — Not triggered — needs ≥ 303.55 (now 299.55)
-- **UNOMINDA** — Not triggered — needs ≥ 1,480.00 (now 1,441.10)
+- **APLLTD** — Not triggered — needs ≥ 1,135.75 (now 1,125.70)
+- **INDGN** — Not triggered — needs ≥ 716.50 (now 709.40)
+- **KPRMILL** — Not triggered — needs ≥ 1,281.00 (now 1,258.20)
+- **MARICO** — Not triggered — needs ≥ 962.75 (now 957.35)
+- **NYKAA** — Not triggered — needs ≥ 385.60 (now 379.10)
+- **GROWW** — Not triggered — needs ≥ 243.60 (now 236.02)
 
 **Execution rules:** buy-stop at the entry trigger · skip if the open gaps above the “don't chase” price · cancel if not triggered within 2 sessions · exit if T1 isn't hit within 5 sessions · book part at T1, trail the stop to entry.
 
 ### Risk notes
 
-- **APOLLOHOSP** — RSI 70 — short-term overbought.
-- **APOLLOHOSP** — Rich valuation: P/E 61 > 60 — less margin for error on bad news.
-- **GLENMARK** — RSI 72 — short-term overbought.
-- **GLENMARK** — Rich valuation: P/E 61 > 60 — less margin for error on bad news.
-- **CHOICEIN** — Rich valuation: P/E 66 > 60 — less margin for error on bad news.
-- **UNOMINDA** — Rich valuation: P/E 63 > 60 — less margin for error on bad news.
+- **APLLTD** — RSI 70 — short-term overbought.
+- **APLLTD** — Breakout volume is adequate but not exceptional (< 2× average).
+- **KPRMILL** — 52-week high 1331.08 is only 0.84R above entry — T1 faces overhead supply.
+- **MARICO** — Rich valuation: P/E 61 > 60 — less margin for error on bad news.
+- **NYKAA** — Rich valuation: P/E 338 > 60 — less margin for error on bad news.
 
 ## Watchlist (24)
 
 | Symbol | Action | Setup | Score | Why not a setup |
 |---|---|---|---:|---|
-| MENONBE | WATCH | Breakout | 92 | setup: stop 9.0% wider than max 8.0% |
-| SUNPHARMA | WATCH | Breakout | 91 | portfolio: sector cap (2) for Healthcare |
-| ASTERDM | WATCH | Breakout | 89 | portfolio: sector cap (2) for Healthcare |
-| JAYKAY | WATCH | Breakout | 88 | setup: stop 8.3% wider than max 8.0% |
-| THELEELA | WATCH | Breakout | 87 | portfolio: max open positions (6) reached |
-| NYKAA | WATCH | Pre-Breakout | 87 | portfolio: max open positions (6) reached |
+| APOLLOHOSP | WATCH | Pre-Breakout | 94 | portfolio: sector cap (2) for Healthcare |
+| AKUMS | WATCH | Breakout | 92 | portfolio: sector cap (2) for Healthcare |
+| GLENMARK | WATCH | Breakout | 90 | breakout Extended (RSI ≥ 75 or > 5% above level) — wait for a pullback |
+| ZYDUSLIFE | WATCH | Breakout | 89 | portfolio: sector cap (2) for Healthcare |
+| AUROPHARMA | WATCH | Pre-Breakout | 88 | portfolio: sector cap (2) for Healthcare |
+| THELEELA | WATCH | Breakout | 87 | breakout Extended (RSI ≥ 75 or > 5% above level) — wait for a pullback |
+| ZENSARTECH | WATCH | Pullback | 87 | portfolio: max open positions (6) reached |
+| M&M | WATCH | Pre-Breakout | 87 | portfolio: max open positions (6) reached |
+| DLF | WATCH | Pre-Breakout | 87 | portfolio: max open positions (6) reached |
+| SPAL | WATCH | Breakout | 86 | setup: stop 8.4% wider than max 8.0% |
 | PVRINOX | WATCH | Pre-Breakout | 86 | portfolio: max open positions (6) reached |
-| HONASA | WATCH | Pullback | 86 | portfolio: max open positions (6) reached |
-| INDHOTEL | WATCH | Pre-Breakout | 85 | portfolio: max open positions (6) reached |
-| HDFCBANK | WATCH | Pre-Breakout | 85 | portfolio: max open positions (6) reached |
-| TATACONSUM | WATCH | Pre-Breakout | 84 | portfolio: max open positions (6) reached |
-| DLF | WATCH | Pre-Breakout | 84 | portfolio: max open positions (6) reached |
-| CIPLA | WATCH | Pre-Breakout | 83 | portfolio: max open positions (6) reached |
-| DATAPATTNS | WATCH | Breakout | 82 | portfolio: max open positions (6) reached |
-| POONAWALLA | WATCH | Pre-Breakout | 80 | portfolio: max open positions (6) reached |
-| GCSL | WATCH | Pre-Breakout | 80 | portfolio: max open positions (6) reached |
-| PROTEAN | WATCH | Pullback | 75 | portfolio: max open positions (6) reached |
-| MANKIND | WATCH | Pre-Breakout | 75 | portfolio: max open positions (6) reached |
-| ATHERENERG | WATCH | Pre-Breakout | 75 | portfolio: max open positions (6) reached |
-| MARICO | WATCH | Pre-Breakout | 74 | portfolio: max open positions (6) reached |
-| ZYDUSLIFE | WATCH | Pre-Breakout | 73 | portfolio: max open positions (6) reached |
-| SHALPAINTS | WATCH | Breakout | 71 | breakout Extended (RSI ≥ 75 or > 5% above level) — wait for a pullback |
-| AXISBANK | WATCH | Pre-Breakout | 68 | portfolio: max open positions (6) reached |
-| INDIGO | WATCH | Pre-Breakout | 67 | portfolio: max open positions (6) reached |
+| IGIL | WATCH | Pullback | 86 | portfolio: max open positions (6) reached |
+| ICICIBANK | WATCH | Pre-Breakout | 85 | portfolio: max open positions (6) reached |
+| CIPLA | WATCH | Pre-Breakout | 84 | portfolio: max open positions (6) reached |
+| HDFCBANK | WATCH | Pre-Breakout | 82 | portfolio: max open positions (6) reached |
+| PETRONET | WATCH | Pullback | 81 | portfolio: max open positions (6) reached |
+| BANKINDIA | WATCH | Pullback | 80 | portfolio: max open positions (6) reached |
+| FILATEX | WATCH | Pullback | 79 | portfolio: max open positions (6) reached |
+| ATHERENERG | WATCH | Breakout | 78 | portfolio: max open positions (6) reached |
+| 360ONE | WATCH | Pre-Breakout | 77 | portfolio: max open positions (6) reached |
+| MBAPL | WATCH | Pullback | 77 | portfolio: max open positions (6) reached |
+| MANKIND | WATCH | Pre-Breakout | 76 | portfolio: max open positions (6) reached |
+| EICHERMOT | WATCH | Pre-Breakout | 75 | portfolio: max open positions (6) reached |
+| GHCLTEXTIL | WATCH | Pullback | 75 | portfolio: max open positions (6) reached |
 
 ## Strongest sectors
 
 | Sector | 3M median % | Breadth % | Score |
 |---|---:|---:|---:|
-| Healthcare | +7.4 | 84 | 100 |
-| Realty | +9.3 | 91 | 95 |
-| Textiles | +9.5 | 60 | 90 |
-| Automobile and Auto Components | +6.4 | 72 | 86 |
-| Information Technology | +7.7 | 50 | 81 |
+| Textiles | +12.3 | 80 | 100 |
+| Healthcare | +9.5 | 86 | 95 |
+| Realty | +12.1 | 91 | 90 |
+| Automobile and Auto Components | +7.1 | 75 | 86 |
+| Chemicals | +2.6 | 58 | 81 |
 
-## Data quality — 393 excluded
+## Data quality — 395 excluded
 
-- 3BBLACKBIO: insufficient_history:82<220
-- AARNAV: insufficient_history:198<220
-- AASTHA: insufficient_history:113<220
-- ABANSENT: insufficient_history:82<220
-- ABMKNO: insufficient_history:81<220
-- ACEVECTOR: insufficient_history:50<220
-- ACGL: insufficient_history:82<220
-- ACSTECH: insufficient_history:82<220
-- ADDIND: insufficient_history:81<220
-- ADROITIND: insufficient_history:52<220
-- ADVIKCA: insufficient_history:82<220
-- AEPL: insufficient_history:188<220
-- AEROPLANE: insufficient_history:175<220
-- AGL: insufficient_history:114<220
-- AKCAPIT: insufficient_history:82<220
-- ALFREDHE: insufficient_history:72<220
-- ALPINETEX: insufficient_history:102<220
-- AMAL: insufficient_history:82<220
-- AMARJOTHI: insufficient_history:84<220, extreme_move:83.3%_on_2026-08-17 (unadjusted split/bonus?)
-- AMBALALSA: insufficient_history:163<220
+- 3BBLACKBIO: insufficient_history:83<220
+- AARNAV: insufficient_history:199<220
+- AASTHA: insufficient_history:114<220
+- ABANSENT: insufficient_history:83<220
+- ABMKNO: insufficient_history:82<220
+- ACEVECTOR: insufficient_history:51<220
+- ACGL: insufficient_history:83<220
+- ACSTECH: insufficient_history:83<220
+- ADDIND: insufficient_history:82<220
+- ADROITIND: insufficient_history:53<220
+- ADVIKCA: insufficient_history:83<220
+- AEPL: insufficient_history:189<220
+- AEROPLANE: insufficient_history:176<220
+- AGL: insufficient_history:115<220
+- AKCAPIT: insufficient_history:83<220
+- ALFREDHE: insufficient_history:73<220
+- ALPINETEX: insufficient_history:103<220
+- AMAL: insufficient_history:83<220
+- AMARJOTHI: insufficient_history:85<220, extreme_move:83.3%_on_2026-08-17 (unadjusted split/bonus?)
+- AMBALALSA: insufficient_history:164<220
 
 ---
-Sources: Yahoo Finance (adjusted daily OHLCV, fundamentals, calendar), NSE bhavcopy 2026-12-16 (close cross-check), 1035 clearly illiquid stocks skipped before indicators, pandas-ta-classic indicator confluence
+Sources: Yahoo Finance (adjusted daily OHLCV, fundamentals, calendar), NSE bhavcopy 2026-12-17 (close cross-check), 1040 clearly illiquid stocks skipped before indicators, pandas-ta-classic indicator confluence
 
 > Research output only — not investment advice and not an order. Verify prices, results dates and liquidity before trading; size positions to your own risk tolerance.
