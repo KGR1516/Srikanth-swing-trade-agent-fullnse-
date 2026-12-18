@@ -1,14 +1,15 @@
 {
   "as_of": "2026-12-18",
-  "generated_at": "2026-12-18 16:16 IST",
-  "session": "morning",
-  "session_label": "Morning run 16:16 IST — setups from the 2026-12-18 close, with live status today",
+  "generated_at": "2026-12-18 20:55 IST",
+  "session": "afternoon",
+  "session_label": "Afternoon run 20:54 IST — PROVISIONAL: today's candle is not final until 15:30",
   "capital": 500000.0,
   "universe_size": 2447,
   "universe_name": "Full NSE",
   "data_sources": [
     "Yahoo Finance (adjusted daily OHLCV, fundamentals, calendar)",
-    "NSE bhavcopy 2026-12-17 (close cross-check)",
+    "prefetched history + live refresh of 1132 liquid stocks at 20:55:29 IST",
+    "NSE bhavcopy 2026-12-18 (close cross-check)",
     "1044 clearly illiquid stocks skipped before indicators",
     "pandas-ta-classic indicator confluence"
   ],
@@ -30,6 +31,272 @@
   "setups": [
     {
       "rank": 1,
+      "symbol": "URBANCO",
+      "sector": "Consumer Services",
+      "as_of": "2026-12-18",
+      "setup_type": "Breakout",
+      "close": 206.25,
+      "entry_trigger": 208.55,
+      "entry_limit": 212.7,
+      "stop": 195.9,
+      "target1": 233.85,
+      "target2": 246.5,
+      "risk_per_share": 12.65,
+      "stop_pct": 6.07,
+      "rr_t1": 2.0,
+      "rr_t2": 3.0,
+      "quantity": 197,
+      "position_value": 41084.35,
+      "capital_at_risk": 2492.05,
+      "room_to_52w_high_r": null,
+      "valid_sessions": 2,
+      "time_stop_sessions": 5,
+      "technical_score": 100.0,
+      "rs_percentile": 90.6,
+      "sector_score": 81.0,
+      "fundamental_score": 50.0,
+      "event_score": 100.0,
+      "final_score": 87.5,
+      "action": "BUY NOW",
+      "confluence_score": 94.7,
+      "penalty": 0.0,
+      "breakout_grade": "Unconfirmed",
+      "live_status": "Held",
+      "follow_through": "Strong",
+      "score_breakdown": {
+        "technical_pts": 34.0,
+        "relative_strength_pts": 15.4,
+        "fundamental_pts": 8.5,
+        "sector_pts": 6.9,
+        "event_pts": 8.5,
+        "confluence_pts": 14.2,
+        "weighted": 87.5,
+        "penalty": 0.0,
+        "final": 87.5
+      },
+      "confluence": {
+        "confluence_score": 94.7,
+        "conf_trend": 100.0,
+        "conf_momentum": 87.3,
+        "conf_overlap": 97.0,
+        "conf_volume": 94.4,
+        "indicators_computed": 403
+      },
+      "today_status": "",
+      "today_last": null,
+      "status": "RESEARCH SETUP",
+      "evidence": [
+        {
+          "rule": "liq:min_price",
+          "value": 206.25,
+          "threshold": ">= 50",
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "liq:avg_volume_20d",
+          "value": 13088183,
+          "threshold": ">= 250,000",
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "liq:avg_traded_value_cr",
+          "value": 246.4,
+          "threshold": ">= 10",
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "bo:close_above_20d_high",
+          "value": 2.57,
+          "threshold": "> 0%",
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "bo:volume_ratio",
+          "value": 2.43,
+          "threshold": ">= 1.5",
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "bo:extension_pct",
+          "value": 2.57,
+          "threshold": "<= 5.0%",
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "bo:close_in_upper_range",
+          "value": 0.91,
+          "threshold": ">= 0.5",
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "bo:trend_close>EMA50>EMA200",
+          "value": true,
+          "threshold": true,
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "bo:clears_60d_closing_high",
+          "value": 197.42,
+          "threshold": "close above",
+          "passed": true,
+          "note": "major level (stock-2)"
+        },
+        {
+          "rule": "mo:close>EMA20",
+          "value": 206.25,
+          "threshold": 186.49,
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "mo:EMA20>EMA50",
+          "value": 186.49,
+          "threshold": 174.51,
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "mo:EMA50>EMA200",
+          "value": 174.51,
+          "threshold": 153.31,
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "mo:EMA200_rising_20d_pct",
+          "value": 5.01,
+          "threshold": "> 0",
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "mo:RSI",
+          "value": 70.6,
+          "threshold": "50–72",
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "mo:ADX",
+          "value": 33.7,
+          "threshold": ">= 20",
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "mo:MACD_hist",
+          "value": 0.509,
+          "threshold": "> 0",
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "mo:pct_of_52w_high",
+          "value": 99.3,
+          "threshold": ">= 75",
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "mo:supertrend_up",
+          "value": "Up",
+          "threshold": "Up",
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "mo:OBV_rising",
+          "value": true,
+          "threshold": true,
+          "passed": true,
+          "note": "accumulation"
+        },
+        {
+          "rule": "fund:ROE %",
+          "value": null,
+          "threshold": ">= 12",
+          "passed": false,
+          "note": "unavailable"
+        },
+        {
+          "rule": "fund:Debt/Equity",
+          "value": null,
+          "threshold": "<= 1.0",
+          "passed": false,
+          "note": "unavailable"
+        },
+        {
+          "rule": "fund:Revenue growth %",
+          "value": null,
+          "threshold": ">= 5",
+          "passed": false,
+          "note": "unavailable"
+        },
+        {
+          "rule": "fund:EPS growth %",
+          "value": null,
+          "threshold": ">= 0",
+          "passed": false,
+          "note": "unavailable"
+        },
+        {
+          "rule": "fund:Profit margin %",
+          "value": null,
+          "threshold": ">= 5",
+          "passed": false,
+          "note": "unavailable"
+        },
+        {
+          "rule": "fund:P/E",
+          "value": null,
+          "threshold": "<= 80",
+          "passed": false,
+          "note": "unavailable"
+        },
+        {
+          "rule": "fund:coverage",
+          "value": 0.0,
+          "threshold": ">= 40%",
+          "passed": false,
+          "note": "insufficient data → neutral score"
+        },
+        {
+          "rule": "setup:entry_trigger",
+          "value": 208.55,
+          "threshold": "above breakout-day high (continuation confirmation)",
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "setup:stop",
+          "value": 195.9,
+          "threshold": "1.5×ATR",
+          "passed": true,
+          "note": "6.07% below entry"
+        },
+        {
+          "rule": "setup:reward_risk_t1",
+          "value": 2.0,
+          "threshold": ">= 2.0",
+          "passed": true,
+          "note": ""
+        }
+      ],
+      "risks": [
+        "RSI 71 — short-term overbought.",
+        "High volatility (ATR 4.1% of price)."
+      ]
+    },
+    {
+      "rank": 2,
       "symbol": "MEDANTA",
       "sector": "Healthcare",
       "as_of": "2026-12-18",
@@ -53,9 +320,9 @@
       "technical_score": 100.0,
       "rs_percentile": 78.2,
       "sector_score": 100.0,
-      "fundamental_score": 100.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
-      "final_score": 95.5,
+      "final_score": 87.0,
       "action": "BUY NOW",
       "confluence_score": 94.5,
       "penalty": 0.0,
@@ -65,13 +332,13 @@
       "score_breakdown": {
         "technical_pts": 34.0,
         "relative_strength_pts": 13.3,
-        "fundamental_pts": 17.0,
+        "fundamental_pts": 8.5,
         "sector_pts": 8.5,
         "event_pts": 8.5,
         "confluence_pts": 14.2,
-        "weighted": 95.5,
+        "weighted": 87.0,
         "penalty": 0.0,
-        "final": 95.5
+        "final": 87.0
       },
       "confluence": {
         "confluence_score": 94.5,
@@ -81,8 +348,8 @@
         "conf_volume": 94.4,
         "indicators_computed": 403
       },
-      "today_status": "Not triggered — needs ≥ 1,625.35 (now 1,596.20)",
-      "today_last": 1596.199951171875,
+      "today_status": "",
+      "today_last": null,
       "status": "RESEARCH SETUP",
       "evidence": [
         {
@@ -220,45 +487,52 @@
         },
         {
           "rule": "fund:ROE %",
-          "value": 15.23,
+          "value": null,
           "threshold": ">= 12",
-          "passed": true,
-          "note": ""
+          "passed": false,
+          "note": "unavailable"
         },
         {
           "rule": "fund:Debt/Equity",
-          "value": 0.31,
+          "value": null,
           "threshold": "<= 1.0",
-          "passed": true,
-          "note": ""
+          "passed": false,
+          "note": "unavailable"
         },
         {
           "rule": "fund:Revenue growth %",
-          "value": 33.6,
+          "value": null,
           "threshold": ">= 5",
-          "passed": true,
-          "note": ""
+          "passed": false,
+          "note": "unavailable"
         },
         {
           "rule": "fund:EPS growth %",
-          "value": 39.2,
+          "value": null,
           "threshold": ">= 0",
-          "passed": true,
-          "note": ""
+          "passed": false,
+          "note": "unavailable"
         },
         {
           "rule": "fund:Profit margin %",
-          "value": 12.24,
+          "value": null,
           "threshold": ">= 5",
-          "passed": true,
-          "note": ""
+          "passed": false,
+          "note": "unavailable"
         },
         {
           "rule": "fund:P/E",
-          "value": 69.46,
+          "value": null,
           "threshold": "<= 80",
-          "passed": true,
-          "note": ""
+          "passed": false,
+          "note": "unavailable"
+        },
+        {
+          "rule": "fund:coverage",
+          "value": 0.0,
+          "threshold": ">= 40%",
+          "passed": false,
+          "note": "insufficient data → neutral score"
         },
         {
           "rule": "setup:entry_trigger",
@@ -282,12 +556,275 @@
           "note": ""
         }
       ],
+      "risks": []
+    },
+    {
+      "rank": 3,
+      "symbol": "AETHER",
+      "sector": "Chemicals",
+      "as_of": "2026-12-18",
+      "setup_type": "Breakout",
+      "close": 2015.6,
+      "entry_trigger": 2044.1,
+      "entry_limit": 2084.95,
+      "stop": 1937.95,
+      "target1": 2256.4,
+      "target2": 2362.55,
+      "risk_per_share": 106.15,
+      "stop_pct": 5.19,
+      "rr_t1": 2.0,
+      "rr_t2": 3.0,
+      "quantity": 23,
+      "position_value": 47014.3,
+      "capital_at_risk": 2441.45,
+      "room_to_52w_high_r": null,
+      "valid_sessions": 2,
+      "time_stop_sessions": 5,
+      "technical_score": 100.0,
+      "rs_percentile": 91.2,
+      "sector_score": 71.4,
+      "fundamental_score": 50.0,
+      "event_score": 100.0,
+      "final_score": 86.9,
+      "action": "BUY NOW",
+      "confluence_score": 95.6,
+      "penalty": 0.0,
+      "breakout_grade": "Unconfirmed",
+      "live_status": "Held",
+      "follow_through": "Strong",
+      "score_breakdown": {
+        "technical_pts": 34.0,
+        "relative_strength_pts": 15.5,
+        "fundamental_pts": 8.5,
+        "sector_pts": 6.1,
+        "event_pts": 8.5,
+        "confluence_pts": 14.3,
+        "weighted": 86.9,
+        "penalty": 0.0,
+        "final": 86.9
+      },
+      "confluence": {
+        "confluence_score": 95.6,
+        "conf_trend": 100.0,
+        "conf_momentum": 90.9,
+        "conf_overlap": 97.0,
+        "conf_volume": 94.4,
+        "indicators_computed": 403
+      },
+      "today_status": "",
+      "today_last": null,
+      "status": "RESEARCH SETUP",
+      "evidence": [
+        {
+          "rule": "liq:min_price",
+          "value": 2015.6,
+          "threshold": ">= 50",
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "liq:avg_volume_20d",
+          "value": 378881,
+          "threshold": ">= 250,000",
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "liq:avg_traded_value_cr",
+          "value": 70.72,
+          "threshold": ">= 10",
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "bo:close_above_20d_high",
+          "value": 0.98,
+          "threshold": "> 0%",
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "bo:volume_ratio",
+          "value": 1.62,
+          "threshold": ">= 1.5",
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "bo:extension_pct",
+          "value": 0.98,
+          "threshold": "<= 5.0%",
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "bo:close_in_upper_range",
+          "value": 0.71,
+          "threshold": ">= 0.5",
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "bo:trend_close>EMA50>EMA200",
+          "value": true,
+          "threshold": true,
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "bo:clears_60d_closing_high",
+          "value": 1993.9,
+          "threshold": "close above",
+          "passed": true,
+          "note": "major level (stock-2)"
+        },
+        {
+          "rule": "mo:close>EMA20",
+          "value": 2015.6,
+          "threshold": 1867.7,
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "mo:EMA20>EMA50",
+          "value": 1867.7,
+          "threshold": 1755.52,
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "mo:EMA50>EMA200",
+          "value": 1755.52,
+          "threshold": 1466.2,
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "mo:EMA200_rising_20d_pct",
+          "value": 6.34,
+          "threshold": "> 0",
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "mo:RSI",
+          "value": 68.8,
+          "threshold": "50–72",
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "mo:ADX",
+          "value": 28.9,
+          "threshold": ">= 20",
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "mo:MACD_hist",
+          "value": 5.258,
+          "threshold": "> 0",
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "mo:pct_of_52w_high",
+          "value": 98.9,
+          "threshold": ">= 75",
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "mo:supertrend_up",
+          "value": "Up",
+          "threshold": "Up",
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "mo:OBV_rising",
+          "value": true,
+          "threshold": true,
+          "passed": true,
+          "note": "accumulation"
+        },
+        {
+          "rule": "fund:ROE %",
+          "value": null,
+          "threshold": ">= 12",
+          "passed": false,
+          "note": "unavailable"
+        },
+        {
+          "rule": "fund:Debt/Equity",
+          "value": null,
+          "threshold": "<= 1.0",
+          "passed": false,
+          "note": "unavailable"
+        },
+        {
+          "rule": "fund:Revenue growth %",
+          "value": null,
+          "threshold": ">= 5",
+          "passed": false,
+          "note": "unavailable"
+        },
+        {
+          "rule": "fund:EPS growth %",
+          "value": null,
+          "threshold": ">= 0",
+          "passed": false,
+          "note": "unavailable"
+        },
+        {
+          "rule": "fund:Profit margin %",
+          "value": null,
+          "threshold": ">= 5",
+          "passed": false,
+          "note": "unavailable"
+        },
+        {
+          "rule": "fund:P/E",
+          "value": null,
+          "threshold": "<= 80",
+          "passed": false,
+          "note": "unavailable"
+        },
+        {
+          "rule": "fund:coverage",
+          "value": 0.0,
+          "threshold": ">= 40%",
+          "passed": false,
+          "note": "insufficient data → neutral score"
+        },
+        {
+          "rule": "setup:entry_trigger",
+          "value": 2044.1,
+          "threshold": "above breakout-day high (continuation confirmation)",
+          "passed": true,
+          "note": ""
+        },
+        {
+          "rule": "setup:stop",
+          "value": 1937.95,
+          "threshold": "1.5×ATR",
+          "passed": true,
+          "note": "5.19% below entry"
+        },
+        {
+          "rule": "setup:reward_risk_t1",
+          "value": 2.0,
+          "threshold": ">= 2.0",
+          "passed": true,
+          "note": ""
+        }
+      ],
       "risks": [
-        "Rich valuation: P/E 69 > 60 — less margin for error on bad news."
+        "Breakout volume is adequate but not exceptional (< 2× average)."
       ]
     },
     {
-      "rank": 2,
+      "rank": 4,
       "symbol": "APOLLOHOSP",
       "sector": "Healthcare",
       "as_of": "2026-12-18",
@@ -311,9 +848,9 @@
       "technical_score": 100.0,
       "rs_percentile": 76.2,
       "sector_score": 100.0,
-      "fundamental_score": 100.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
-      "final_score": 95.4,
+      "final_score": 86.9,
       "action": "BUY NOW",
       "confluence_score": 96.2,
       "penalty": 0.0,
@@ -323,13 +860,13 @@
       "score_breakdown": {
         "technical_pts": 34.0,
         "relative_strength_pts": 13.0,
-        "fundamental_pts": 17.0,
+        "fundamental_pts": 8.5,
         "sector_pts": 8.5,
         "event_pts": 8.5,
         "confluence_pts": 14.4,
-        "weighted": 95.4,
+        "weighted": 86.9,
         "penalty": 0.0,
-        "final": 95.4
+        "final": 86.9
       },
       "confluence": {
         "confluence_score": 96.2,
@@ -339,8 +876,8 @@
         "conf_volume": 94.4,
         "indicators_computed": 403
       },
-      "today_status": "Not triggered — needs ≥ 9,738.05 (now 9,628.00)",
-      "today_last": 9628.0,
+      "today_status": "",
+      "today_last": null,
       "status": "RESEARCH SETUP",
       "evidence": [
         {
@@ -471,52 +1008,52 @@
         },
         {
           "rule": "fund:ROE %",
-          "value": 22.53,
+          "value": null,
           "threshold": ">= 12",
-          "passed": true,
-          "note": ""
+          "passed": false,
+          "note": "unavailable"
         },
         {
           "rule": "fund:Debt/Equity",
-          "value": 0.73,
+          "value": null,
           "threshold": "<= 1.0",
-          "passed": true,
-          "note": ""
+          "passed": false,
+          "note": "unavailable"
         },
         {
           "rule": "fund:Revenue growth %",
-          "value": 20.8,
+          "value": null,
           "threshold": ">= 5",
-          "passed": true,
-          "note": ""
+          "passed": false,
+          "note": "unavailable"
         },
         {
           "rule": "fund:EPS growth %",
-          "value": 31.9,
+          "value": null,
           "threshold": ">= 0",
-          "passed": true,
-          "note": ""
+          "passed": false,
+          "note": "unavailable"
         },
         {
           "rule": "fund:Profit margin %",
-          "value": 8.05,
+          "value": null,
           "threshold": ">= 5",
-          "passed": true,
-          "note": ""
+          "passed": false,
+          "note": "unavailable"
         },
         {
           "rule": "fund:P/E",
-          "value": 61.5,
+          "value": null,
           "threshold": "<= 80",
-          "passed": true,
-          "note": ""
+          "passed": false,
+          "note": "unavailable"
         },
         {
-          "rule": "event:days_to_results",
-          "value": 54,
-          "threshold": "> 5",
-          "passed": true,
-          "note": "2027-02-10"
+          "rule": "fund:coverage",
+          "value": 0.0,
+          "threshold": ">= 40%",
+          "passed": false,
+          "note": "insufficient data → neutral score"
         },
         {
           "rule": "setup:entry_trigger",
@@ -541,370 +1078,111 @@
         }
       ],
       "risks": [
-        "RSI 72 — short-term overbought.",
-        "Rich valuation: P/E 61 > 60 — less margin for error on bad news."
+        "RSI 72 — short-term overbought."
       ]
     },
     {
-      "rank": 3,
-      "symbol": "KPRMILL",
-      "sector": "Textiles",
-      "as_of": "2026-12-18",
-      "setup_type": "Pre-Breakout",
-      "close": 1258.9,
-      "entry_trigger": 1280.9,
-      "entry_limit": 1306.5,
-      "stop": 1222.45,
-      "target1": 1397.8,
-      "target2": 1456.25,
-      "risk_per_share": 58.45,
-      "stop_pct": 4.56,
-      "rr_t1": 2.0,
-      "rr_t2": 3.0,
-      "quantity": 42,
-      "position_value": 53797.8,
-      "capital_at_risk": 2454.9,
-      "room_to_52w_high_r": 0.86,
-      "valid_sessions": 2,
-      "time_stop_sessions": 5,
-      "technical_score": 100.0,
-      "rs_percentile": 75.2,
-      "sector_score": 95.2,
-      "fundamental_score": 100.0,
-      "event_score": 100.0,
-      "final_score": 93.0,
-      "action": "BUY NOW",
-      "confluence_score": 84.0,
-      "penalty": 0.0,
-      "breakout_grade": "",
-      "live_status": "",
-      "follow_through": "Strong",
-      "score_breakdown": {
-        "technical_pts": 34.0,
-        "relative_strength_pts": 12.8,
-        "fundamental_pts": 17.0,
-        "sector_pts": 8.1,
-        "event_pts": 8.5,
-        "confluence_pts": 12.6,
-        "weighted": 93.0,
-        "penalty": 0.0,
-        "final": 93.0
-      },
-      "confluence": {
-        "confluence_score": 84.0,
-        "conf_trend": 92.3,
-        "conf_momentum": 89.1,
-        "conf_overlap": 93.9,
-        "conf_volume": 77.8,
-        "indicators_computed": 403
-      },
-      "today_status": "Not triggered — needs ≥ 1,280.90 (now 1,258.90)",
-      "today_last": 1258.9000244140625,
-      "status": "RESEARCH SETUP",
-      "evidence": [
-        {
-          "rule": "liq:min_price",
-          "value": 1258.9,
-          "threshold": ">= 50",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "liq:avg_volume_20d",
-          "value": 473287,
-          "threshold": ">= 250,000",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "liq:avg_traded_value_cr",
-          "value": 57.58,
-          "threshold": ">= 10",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "pb:below_20d_high",
-          "value": true,
-          "threshold": true,
-          "passed": true,
-          "note": "not yet broken out"
-        },
-        {
-          "rule": "pb:dist_to_20d_high_pct",
-          "value": 1.44,
-          "threshold": "<= 3.0%",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "pb:base_depth_pct",
-          "value": 8.97,
-          "threshold": "<= 12.0%",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "pb:volume_contraction_5d<20d",
-          "value": true,
-          "threshold": true,
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "pb:trend_close>EMA50>EMA200",
-          "value": true,
-          "threshold": true,
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "mo:close>EMA20",
-          "value": 1258.9,
-          "threshold": 1222.4,
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "mo:EMA20>EMA50",
-          "value": 1222.4,
-          "threshold": 1180.44,
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "mo:EMA50>EMA200",
-          "value": 1180.44,
-          "threshold": 1092.12,
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "mo:EMA200_rising_20d_pct",
-          "value": 2.73,
-          "threshold": "> 0",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "mo:RSI",
-          "value": 66.3,
-          "threshold": "50–72",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "mo:ADX",
-          "value": 29.7,
-          "threshold": ">= 20",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "mo:MACD_hist",
-          "value": 0.174,
-          "threshold": "> 0",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "mo:pct_of_52w_high",
-          "value": 94.6,
-          "threshold": ">= 75",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "mo:supertrend_up",
-          "value": "Up",
-          "threshold": "Up",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "mo:OBV_rising",
-          "value": true,
-          "threshold": true,
-          "passed": true,
-          "note": "accumulation"
-        },
-        {
-          "rule": "fund:ROE %",
-          "value": 17.98,
-          "threshold": ">= 12",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "fund:Debt/Equity",
-          "value": 0.05,
-          "threshold": "<= 1.0",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "fund:Revenue growth %",
-          "value": 18.9,
-          "threshold": ">= 5",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "fund:EPS growth %",
-          "value": 58.2,
-          "threshold": ">= 0",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "fund:Profit margin %",
-          "value": 14.58,
-          "threshold": ">= 5",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "fund:P/E",
-          "value": 41.4,
-          "threshold": "<= 80",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "event:days_to_results",
-          "value": 53,
-          "threshold": "> 5",
-          "passed": true,
-          "note": "2027-02-09"
-        },
-        {
-          "rule": "setup:entry_trigger",
-          "value": 1280.9,
-          "threshold": "above 20-day high (breakout confirmation)",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "setup:stop",
-          "value": 1222.45,
-          "threshold": "1.5×ATR",
-          "passed": true,
-          "note": "4.56% below entry"
-        },
-        {
-          "rule": "setup:reward_risk_t1",
-          "value": 2.0,
-          "threshold": ">= 2.0",
-          "passed": true,
-          "note": ""
-        }
-      ],
-      "risks": [
-        "52-week high 1331.08 is only 0.86R above entry — T1 faces overhead supply."
-      ]
-    },
-    {
-      "rank": 4,
-      "symbol": "HONASA",
-      "sector": "Fast Moving Consumer Goods",
+      "rank": 5,
+      "symbol": "ATHERENERG",
+      "sector": "Automobile and Auto Components",
       "as_of": "2026-12-18",
       "setup_type": "Breakout",
-      "close": 572.3,
-      "entry_trigger": 583.35,
-      "entry_limit": 595.0,
-      "stop": 552.7,
-      "target1": 644.65,
-      "target2": 675.3,
-      "risk_per_share": 30.65,
-      "stop_pct": 5.25,
+      "close": 2200.1,
+      "entry_trigger": 2261.2,
+      "entry_limit": 2306.4,
+      "stop": 2149.15,
+      "target1": 2485.3,
+      "target2": 2597.35,
+      "risk_per_share": 112.05,
+      "stop_pct": 4.96,
       "rr_t1": 2.0,
       "rr_t2": 3.0,
-      "quantity": 81,
-      "position_value": 47251.35,
-      "capital_at_risk": 2482.65,
+      "quantity": 22,
+      "position_value": 49746.4,
+      "capital_at_risk": 2465.1,
       "room_to_52w_high_r": null,
       "valid_sessions": 2,
       "time_stop_sessions": 5,
-      "technical_score": 95.7,
-      "rs_percentile": 84.5,
-      "sector_score": 66.7,
-      "fundamental_score": 100.0,
+      "technical_score": 93.5,
+      "rs_percentile": 94.4,
+      "sector_score": 85.7,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
-      "final_score": 92.1,
+      "final_score": 86.6,
       "action": "BUY NOW",
-      "confluence_score": 93.2,
+      "confluence_score": 96.8,
       "penalty": 0.0,
       "breakout_grade": "Unconfirmed",
       "live_status": "Held",
-      "follow_through": "Partial",
+      "follow_through": "Strong",
       "score_breakdown": {
-        "technical_pts": 32.5,
-        "relative_strength_pts": 14.4,
-        "fundamental_pts": 17.0,
-        "sector_pts": 5.7,
+        "technical_pts": 31.8,
+        "relative_strength_pts": 16.0,
+        "fundamental_pts": 8.5,
+        "sector_pts": 7.3,
         "event_pts": 8.5,
-        "confluence_pts": 14.0,
-        "weighted": 92.1,
+        "confluence_pts": 14.5,
+        "weighted": 86.6,
         "penalty": 0.0,
-        "final": 92.1
+        "final": 86.6
       },
       "confluence": {
-        "confluence_score": 93.2,
-        "conf_trend": 100.0,
-        "conf_momentum": 80.0,
+        "confluence_score": 96.8,
+        "conf_trend": 92.3,
+        "conf_momentum": 96.4,
         "conf_overlap": 98.5,
-        "conf_volume": 94.4,
+        "conf_volume": 100.0,
         "indicators_computed": 403
       },
-      "today_status": "Not triggered — needs ≥ 583.35 (now 572.30)",
-      "today_last": 572.2999877929688,
+      "today_status": "",
+      "today_last": null,
       "status": "RESEARCH SETUP",
       "evidence": [
         {
           "rule": "liq:min_price",
-          "value": 572.3,
+          "value": 2200.1,
           "threshold": ">= 50",
           "passed": true,
           "note": ""
         },
         {
           "rule": "liq:avg_volume_20d",
-          "value": 2421549,
+          "value": 1715241,
           "threshold": ">= 250,000",
           "passed": true,
           "note": ""
         },
         {
           "rule": "liq:avg_traded_value_cr",
-          "value": 133.05,
+          "value": 346.11,
           "threshold": ">= 10",
           "passed": true,
           "note": ""
         },
         {
           "rule": "bo:close_above_20d_high",
-          "value": 0.05,
+          "value": 1.15,
           "threshold": "> 0%",
           "passed": true,
           "note": ""
         },
         {
           "rule": "bo:volume_ratio",
-          "value": 2.44,
+          "value": 1.81,
           "threshold": ">= 1.5",
           "passed": true,
           "note": ""
         },
         {
           "rule": "bo:extension_pct",
-          "value": 0.05,
+          "value": 1.15,
           "threshold": "<= 5.0%",
           "passed": true,
           "note": ""
         },
         {
           "rule": "bo:close_in_upper_range",
-          "value": 0.61,
+          "value": 0.53,
           "threshold": ">= 0.5",
           "passed": true,
           "note": ""
@@ -918,63 +1196,63 @@
         },
         {
           "rule": "bo:clears_60d_closing_high",
-          "value": 558.85,
+          "value": 2175.0,
           "threshold": "close above",
           "passed": true,
           "note": "major level (stock-2)"
         },
         {
           "rule": "mo:close>EMA20",
-          "value": 572.3,
-          "threshold": 533.97,
+          "value": 2200.1,
+          "threshold": 2005.83,
           "passed": true,
           "note": ""
         },
         {
           "rule": "mo:EMA20>EMA50",
-          "value": 533.97,
-          "threshold": 508.67,
+          "value": 2005.83,
+          "threshold": 1849.23,
           "passed": true,
           "note": ""
         },
         {
           "rule": "mo:EMA50>EMA200",
-          "value": 508.67,
-          "threshold": 436.23,
+          "value": 1849.23,
+          "threshold": 1400.56,
           "passed": true,
           "note": ""
         },
         {
           "rule": "mo:EMA200_rising_20d_pct",
-          "value": 5.48,
+          "value": 10.51,
           "threshold": "> 0",
           "passed": true,
           "note": ""
         },
         {
           "rule": "mo:RSI",
-          "value": 66.7,
+          "value": 73.5,
           "threshold": "50–72",
-          "passed": true,
+          "passed": false,
           "note": ""
         },
         {
           "rule": "mo:ADX",
-          "value": 31.7,
+          "value": 38.6,
           "threshold": ">= 20",
           "passed": true,
           "note": ""
         },
         {
           "rule": "mo:MACD_hist",
-          "value": -0.281,
+          "value": 9.444,
           "threshold": "> 0",
-          "passed": false,
+          "passed": true,
           "note": ""
         },
         {
           "rule": "mo:pct_of_52w_high",
-          "value": 98.5,
+          "value": 97.6,
           "threshold": ">= 75",
           "passed": true,
           "note": ""
@@ -995,59 +1273,66 @@
         },
         {
           "rule": "fund:ROE %",
-          "value": 20.55,
+          "value": null,
           "threshold": ">= 12",
-          "passed": true,
-          "note": ""
+          "passed": false,
+          "note": "unavailable"
         },
         {
           "rule": "fund:Debt/Equity",
-          "value": 0.09,
+          "value": null,
           "threshold": "<= 1.0",
-          "passed": true,
-          "note": ""
+          "passed": false,
+          "note": "unavailable"
         },
         {
           "rule": "fund:Revenue growth %",
-          "value": 35.9,
+          "value": null,
           "threshold": ">= 5",
-          "passed": true,
-          "note": ""
+          "passed": false,
+          "note": "unavailable"
         },
         {
           "rule": "fund:EPS growth %",
-          "value": 85.8,
+          "value": null,
           "threshold": ">= 0",
-          "passed": true,
-          "note": ""
+          "passed": false,
+          "note": "unavailable"
         },
         {
           "rule": "fund:Profit margin %",
-          "value": 10.3,
+          "value": null,
           "threshold": ">= 5",
-          "passed": true,
-          "note": ""
+          "passed": false,
+          "note": "unavailable"
         },
         {
           "rule": "fund:P/E",
-          "value": 67.17,
+          "value": null,
           "threshold": "<= 80",
-          "passed": true,
-          "note": ""
+          "passed": false,
+          "note": "unavailable"
+        },
+        {
+          "rule": "fund:coverage",
+          "value": 0.0,
+          "threshold": ">= 40%",
+          "passed": false,
+          "note": "insufficient data → neutral score"
         },
         {
           "rule": "setup:entry_trigger",
-          "value": 583.35,
+          "value": 2261.2,
           "threshold": "above breakout-day high (continuation confirmation)",
           "passed": true,
           "note": ""
         },
         {
           "rule": "setup:stop",
-          "value": 552.7,
+          "value": 2149.15,
           "threshold": "1.5×ATR",
           "passed": true,
-          "note": "5.25% below entry"
+          "note": "4.96% below entry"
         },
         {
           "rule": "setup:reward_risk_t1",
@@ -1058,11 +1343,12 @@
         }
       ],
       "risks": [
-        "Rich valuation: P/E 67 > 60 — less margin for error on bad news."
+        "RSI 74 — short-term overbought.",
+        "Breakout volume is adequate but not exceptional (< 2× average)."
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "symbol": "NYKAA",
       "sector": "Consumer Services",
       "as_of": "2026-12-18",
@@ -1086,9 +1372,9 @@
       "technical_score": 100.0,
       "rs_percentile": 81.2,
       "sector_score": 81.0,
-      "fundamental_score": 80.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
-      "final_score": 91.4,
+      "final_score": 86.3,
       "action": "BUY NOW",
       "confluence_score": 97.2,
       "penalty": 0.0,
@@ -1098,13 +1384,13 @@
       "score_breakdown": {
         "technical_pts": 34.0,
         "relative_strength_pts": 13.8,
-        "fundamental_pts": 13.6,
+        "fundamental_pts": 8.5,
         "sector_pts": 6.9,
         "event_pts": 8.5,
         "confluence_pts": 14.6,
-        "weighted": 91.4,
+        "weighted": 86.3,
         "penalty": 0.0,
-        "final": 91.4
+        "final": 86.3
       },
       "confluence": {
         "confluence_score": 97.2,
@@ -1114,8 +1400,8 @@
         "conf_volume": 100.0,
         "indicators_computed": 403
       },
-      "today_status": "Not triggered — needs ≥ 388.00 (now 385.00)",
-      "today_last": 385.0,
+      "today_status": "",
+      "today_last": null,
       "status": "RESEARCH SETUP",
       "evidence": [
         {
@@ -1253,52 +1539,52 @@
         },
         {
           "rule": "fund:ROE %",
-          "value": 20.77,
+          "value": null,
           "threshold": ">= 12",
-          "passed": true,
-          "note": ""
+          "passed": false,
+          "note": "unavailable"
         },
         {
           "rule": "fund:Debt/Equity",
-          "value": 0.89,
+          "value": null,
           "threshold": "<= 1.0",
-          "passed": true,
-          "note": ""
+          "passed": false,
+          "note": "unavailable"
         },
         {
           "rule": "fund:Revenue growth %",
-          "value": 28.1,
+          "value": null,
           "threshold": ">= 5",
-          "passed": true,
-          "note": ""
+          "passed": false,
+          "note": "unavailable"
         },
         {
           "rule": "fund:EPS growth %",
-          "value": 191.7,
+          "value": null,
           "threshold": ">= 0",
-          "passed": true,
-          "note": ""
+          "passed": false,
+          "note": "unavailable"
         },
         {
           "rule": "fund:Profit margin %",
-          "value": 2.85,
+          "value": null,
           "threshold": ">= 5",
           "passed": false,
-          "note": ""
+          "note": "unavailable"
         },
         {
           "rule": "fund:P/E",
-          "value": 343.75,
+          "value": null,
           "threshold": "<= 80",
           "passed": false,
-          "note": ""
+          "note": "unavailable"
         },
         {
-          "rule": "event:days_to_results",
-          "value": 48,
-          "threshold": "> 5",
-          "passed": true,
-          "note": "2027-02-04"
+          "rule": "fund:coverage",
+          "value": 0.0,
+          "threshold": ">= 40%",
+          "passed": false,
+          "note": "insufficient data → neutral score"
         },
         {
           "rule": "setup:entry_trigger",
@@ -1323,340 +1609,11 @@
         }
       ],
       "risks": [
-        "Breakout volume is adequate but not exceptional (< 2× average).",
-        "Rich valuation: P/E 344 > 60 — less margin for error on bad news."
-      ]
-    },
-    {
-      "rank": 6,
-      "symbol": "GROWW",
-      "sector": "Financial Services",
-      "as_of": "2026-12-18",
-      "setup_type": "Breakout",
-      "close": 246.12,
-      "entry_trigger": 247.75,
-      "entry_limit": 252.7,
-      "stop": 236.5,
-      "target1": 270.25,
-      "target2": 281.5,
-      "risk_per_share": 11.25,
-      "stop_pct": 4.54,
-      "rr_t1": 2.0,
-      "rr_t2": 3.0,
-      "quantity": 222,
-      "position_value": 55000.5,
-      "capital_at_risk": 2497.5,
-      "room_to_52w_high_r": null,
-      "valid_sessions": 2,
-      "time_stop_sessions": 5,
-      "technical_score": 95.7,
-      "rs_percentile": 90.5,
-      "sector_score": 38.1,
-      "fundamental_score": 100.0,
-      "event_score": 100.0,
-      "final_score": 91.0,
-      "action": "BUY NOW",
-      "confluence_score": 95.3,
-      "penalty": 0.0,
-      "breakout_grade": "Unconfirmed",
-      "live_status": "Held",
-      "follow_through": "Partial",
-      "score_breakdown": {
-        "technical_pts": 32.5,
-        "relative_strength_pts": 15.4,
-        "fundamental_pts": 17.0,
-        "sector_pts": 3.2,
-        "event_pts": 8.5,
-        "confluence_pts": 14.3,
-        "weighted": 91.0,
-        "penalty": 0.0,
-        "final": 91.0
-      },
-      "confluence": {
-        "confluence_score": 95.3,
-        "conf_trend": 92.3,
-        "conf_momentum": 85.5,
-        "conf_overlap": 98.5,
-        "conf_volume": 100.0,
-        "indicators_computed": 403
-      },
-      "today_status": "Not triggered — needs ≥ 247.75 (now 246.12)",
-      "today_last": 246.1199951171875,
-      "status": "RESEARCH SETUP",
-      "evidence": [
-        {
-          "rule": "liq:min_price",
-          "value": 246.12,
-          "threshold": ">= 50",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "liq:avg_volume_20d",
-          "value": 32902576,
-          "threshold": ">= 250,000",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "liq:avg_traded_value_cr",
-          "value": 756.91,
-          "threshold": ">= 10",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "bo:close_above_20d_high",
-          "value": 1.33,
-          "threshold": "> 0%",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "bo:volume_ratio",
-          "value": 2.03,
-          "threshold": ">= 1.5",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "bo:extension_pct",
-          "value": 1.33,
-          "threshold": "<= 5.0%",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "bo:close_in_upper_range",
-          "value": 0.92,
-          "threshold": ">= 0.5",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "bo:trend_close>EMA50>EMA200",
-          "value": true,
-          "threshold": true,
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "bo:clears_60d_closing_high",
-          "value": 241.09,
-          "threshold": "close above",
-          "passed": true,
-          "note": "major level (stock-2)"
-        },
-        {
-          "rule": "mo:close>EMA20",
-          "value": 246.12,
-          "threshold": 231.25,
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "mo:EMA20>EMA50",
-          "value": 231.25,
-          "threshold": 219.03,
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "mo:EMA50>EMA200",
-          "value": 219.03,
-          "threshold": 195.9,
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "mo:EMA200_rising_20d_pct",
-          "value": 4.15,
-          "threshold": "> 0",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "mo:RSI",
-          "value": 71.8,
-          "threshold": "50–72",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "mo:ADX",
-          "value": 42.5,
-          "threshold": ">= 20",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "mo:MACD_hist",
-          "value": -0.067,
-          "threshold": "> 0",
-          "passed": false,
-          "note": ""
-        },
-        {
-          "rule": "mo:pct_of_52w_high",
-          "value": 99.6,
-          "threshold": ">= 75",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "mo:supertrend_up",
-          "value": "Up",
-          "threshold": "Up",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "mo:OBV_rising",
-          "value": true,
-          "threshold": true,
-          "passed": true,
-          "note": "accumulation"
-        },
-        {
-          "rule": "fund:ROE %",
-          "value": 28.33,
-          "threshold": ">= 12",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "fund:Debt/Equity",
-          "value": 0.01,
-          "threshold": "<= 1.0",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "fund:Revenue growth %",
-          "value": 44.9,
-          "threshold": ">= 5",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "fund:EPS growth %",
-          "value": 49.4,
-          "threshold": ">= 0",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "fund:Profit margin %",
-          "value": 46.0,
-          "threshold": ">= 5",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "fund:P/E",
-          "value": 57.5,
-          "threshold": "<= 80",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "setup:entry_trigger",
-          "value": 247.75,
-          "threshold": "above breakout-day high (continuation confirmation)",
-          "passed": true,
-          "note": ""
-        },
-        {
-          "rule": "setup:stop",
-          "value": 236.5,
-          "threshold": "1.5×ATR",
-          "passed": true,
-          "note": "4.54% below entry"
-        },
-        {
-          "rule": "setup:reward_risk_t1",
-          "value": 2.0,
-          "threshold": ">= 2.0",
-          "passed": true,
-          "note": ""
-        }
-      ],
-      "risks": [
-        "RSI 72 — short-term overbought."
+        "Breakout volume is adequate but not exceptional (< 2× average)."
       ]
     }
   ],
   "watchlist": [
-    {
-      "symbol": "MANKIND",
-      "sector": "Healthcare",
-      "as_of": "2026-12-18",
-      "close": 2832.5,
-      "setup_type": "Pre-Breakout",
-      "technical_score": 85.7,
-      "rs_percentile": 87.2,
-      "rs_excess_pct": 15.3,
-      "sector_score": 100.0,
-      "fundamental_score": 100.0,
-      "event_score": 100.0,
-      "confluence_score": 89.1,
-      "penalty": 0.0,
-      "final_score": 91.3,
-      "action": "WATCH",
-      "breakout_grade": "",
-      "live_status": "",
-      "follow_through": "Partial",
-      "loss_making": false,
-      "failed_breakout": false,
-      "confluence": {
-        "confluence_score": 89.1,
-        "conf_trend": 92.3,
-        "conf_momentum": 81.8,
-        "conf_overlap": 87.9,
-        "conf_volume": 94.4,
-        "indicators_computed": 403
-      },
-      "score_breakdown": {
-        "technical_pts": 29.1,
-        "relative_strength_pts": 14.8,
-        "fundamental_pts": 17.0,
-        "sector_pts": 8.5,
-        "event_pts": 8.5,
-        "confluence_pts": 13.4,
-        "weighted": 91.3,
-        "penalty": 0.0,
-        "final": 91.3
-      },
-      "fundamentals": {
-        "roe_pct": 13.56,
-        "debt_to_equity": 0.30365,
-        "revenue_growth_pct": 17.299999999999997,
-        "eps_growth_pct": 38.9,
-        "profit_margin_pct": 14.582999999999998,
-        "pe": 52.221607,
-        "market_cap_cr": 117005.9034624,
-        "trailing_eps": 54.24,
-        "loss_making": false
-      },
-      "events": {
-        "next_earnings": "2027-01-26",
-        "ex_dividend": "2025-08-08"
-      },
-      "metrics": {
-        "pivot": 2864.7,
-        "dist_to_pivot_pct": 1.14,
-        "base_depth_pct": 9.91,
-        "rsi": 70.0,
-        "adx": 44.5,
-        "pct_of_52w_high": 98.9,
-        "rs_line_new_high": false,
-        "rs_excess_20d_pct": 6.9
-      },
-      "risks": [
-        "RSI 70 — short-term overbought."
-      ],
-      "rejected_reason": "portfolio: sector cap (2) for Healthcare"
-    },
     {
       "symbol": "SUNPHARMA",
       "sector": "Healthcare",
@@ -1667,11 +1624,11 @@
       "rs_percentile": 84.0,
       "rs_excess_pct": 6.3,
       "sector_score": 100.0,
-      "fundamental_score": 80.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 97.2,
       "penalty": 0.0,
-      "final_score": 91.2,
+      "final_score": 86.2,
       "action": "WATCH",
       "breakout_grade": "Extended",
       "live_status": "Held",
@@ -1689,28 +1646,28 @@
       "score_breakdown": {
         "technical_pts": 31.8,
         "relative_strength_pts": 14.3,
-        "fundamental_pts": 13.6,
+        "fundamental_pts": 8.5,
         "sector_pts": 8.5,
         "event_pts": 8.5,
         "confluence_pts": 14.6,
-        "weighted": 91.2,
+        "weighted": 86.2,
         "penalty": 0.0,
-        "final": 91.2
+        "final": 86.2
       },
       "fundamentals": {
-        "roe_pct": 13.104,
-        "debt_to_equity": 0.03619,
-        "revenue_growth_pct": 11.899999999999999,
-        "eps_growth_pct": -36.199999999999996,
-        "profit_margin_pct": 17.793,
-        "pe": 47.501095,
-        "market_cap_cr": 520847.622144,
-        "trailing_eps": 45.7,
+        "roe_pct": null,
+        "debt_to_equity": null,
+        "revenue_growth_pct": null,
+        "eps_growth_pct": null,
+        "profit_margin_pct": null,
+        "pe": null,
+        "market_cap_cr": null,
+        "trailing_eps": null,
         "loss_making": false
       },
       "events": {
-        "next_earnings": "2027-01-28",
-        "ex_dividend": "2026-07-07"
+        "next_earnings": null,
+        "ex_dividend": null
       },
       "metrics": {
         "breakout_level": 2095.2,
@@ -1731,270 +1688,54 @@
       "rejected_reason": "breakout Extended (RSI ≥ 75 or > 5% above level) — wait for a pullback"
     },
     {
-      "symbol": "BSE",
-      "sector": "Financial Services",
-      "as_of": "2026-12-18",
-      "close": 4317.1,
-      "setup_type": "Breakout",
-      "technical_score": 95.7,
-      "rs_percentile": 92.9,
-      "rs_excess_pct": 22.43,
-      "sector_score": 38.1,
-      "fundamental_score": 100.0,
-      "event_score": 100.0,
-      "confluence_score": 91.8,
-      "penalty": 0.0,
-      "final_score": 90.8,
-      "action": "WATCH",
-      "breakout_grade": "Unconfirmed",
-      "live_status": "Held",
-      "follow_through": "Partial",
-      "loss_making": false,
-      "failed_breakout": false,
-      "confluence": {
-        "confluence_score": 91.8,
-        "conf_trend": 100.0,
-        "conf_momentum": 80.0,
-        "conf_overlap": 98.5,
-        "conf_volume": 88.9,
-        "indicators_computed": 403
-      },
-      "score_breakdown": {
-        "technical_pts": 32.5,
-        "relative_strength_pts": 15.8,
-        "fundamental_pts": 17.0,
-        "sector_pts": 3.2,
-        "event_pts": 8.5,
-        "confluence_pts": 13.8,
-        "weighted": 90.8,
-        "penalty": 0.0,
-        "final": 90.8
-      },
-      "fundamentals": {
-        "roe_pct": 38.667,
-        "debt_to_equity": 0.0,
-        "revenue_growth_pct": 35.9,
-        "eps_growth_pct": 44.800000000000004,
-        "profit_margin_pct": 49.754003000000004,
-        "pe": 57.699814,
-        "market_cap_cr": 175329.9943424,
-        "trailing_eps": 74.82,
-        "loss_making": false
-      },
-      "events": {
-        "next_earnings": null,
-        "ex_dividend": "2026-07-10"
-      },
-      "metrics": {
-        "breakout_level": 4175.0,
-        "extension_pct": 3.4,
-        "volume_ratio": 4.75,
-        "breakout_grade": "Unconfirmed",
-        "clears_60d_close_high": true,
-        "rsi": 67.2,
-        "adx": 43.4,
-        "pct_of_52w_high": 97.3,
-        "rs_line_new_high": true,
-        "rs_excess_20d_pct": 13.82
-      },
-      "risks": [],
-      "rejected_reason": "portfolio: max open positions (6) reached"
-    },
-    {
-      "symbol": "AKUMS",
+      "symbol": "CIPLA",
       "sector": "Healthcare",
       "as_of": "2026-12-18",
-      "close": 937.55,
+      "close": 1589.5,
       "setup_type": "Breakout",
       "technical_score": 93.5,
-      "rs_percentile": 89.2,
-      "rs_excess_pct": 10.63,
+      "rs_percentile": 82.9,
+      "rs_excess_pct": 6.23,
       "sector_score": 100.0,
-      "fundamental_score": 75.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
-      "confluence_score": 92.4,
+      "confluence_score": 95.4,
       "penalty": 0.0,
-      "final_score": 90.6,
+      "final_score": 85.7,
       "action": "WATCH",
-      "breakout_grade": "Unconfirmed",
+      "breakout_grade": "Extended",
       "live_status": "Held",
       "follow_through": "Strong",
       "loss_making": false,
       "failed_breakout": false,
       "confluence": {
-        "confluence_score": 92.4,
+        "confluence_score": 95.4,
         "conf_trend": 92.3,
         "conf_momentum": 96.4,
-        "conf_overlap": 95.5,
+        "conf_overlap": 98.5,
         "conf_volume": 94.4,
         "indicators_computed": 403
       },
       "score_breakdown": {
         "technical_pts": 31.8,
-        "relative_strength_pts": 15.2,
-        "fundamental_pts": 12.8,
+        "relative_strength_pts": 14.1,
+        "fundamental_pts": 8.5,
         "sector_pts": 8.5,
         "event_pts": 8.5,
-        "confluence_pts": 13.9,
-        "weighted": 90.6,
-        "penalty": 0.0,
-        "final": 90.6
-      },
-      "fundamentals": {
-        "roe_pct": 10.896,
-        "debt_to_equity": 0.03322,
-        "revenue_growth_pct": 31.900000000000002,
-        "eps_growth_pct": 177.1,
-        "profit_margin_pct": 7.534000000000001,
-        "pe": 39.459175,
-        "market_cap_cr": 14354.0830208,
-        "trailing_eps": 23.76,
-        "loss_making": false
-      },
-      "events": {
-        "next_earnings": null,
-        "ex_dividend": "2026-07-03"
-      },
-      "metrics": {
-        "breakout_level": 922.0,
-        "extension_pct": 1.69,
-        "volume_ratio": 1.84,
-        "breakout_grade": "Unconfirmed",
-        "clears_60d_close_high": true,
-        "rsi": 73.8,
-        "adx": 37.0,
-        "pct_of_52w_high": 98.9,
-        "rs_line_new_high": true,
-        "rs_excess_20d_pct": 30.68
-      },
-      "risks": [
-        "RSI 74 — short-term overbought.",
-        "Breakout volume is adequate but not exceptional (< 2× average)."
-      ],
-      "rejected_reason": "portfolio: max open positions (6) reached"
-    },
-    {
-      "symbol": "SHAILY",
-      "sector": "Basic Materials",
-      "as_of": "2026-12-18",
-      "close": 3799.5,
-      "setup_type": "Breakout",
-      "technical_score": 100.0,
-      "rs_percentile": 89.8,
-      "rs_excess_pct": 11.86,
-      "sector_score": 42.9,
-      "fundamental_score": 90.0,
-      "event_score": 100.0,
-      "confluence_score": 90.1,
-      "penalty": 0.0,
-      "final_score": 90.2,
-      "action": "WATCH",
-      "breakout_grade": "Solid",
-      "live_status": "Held",
-      "follow_through": "Strong",
-      "loss_making": false,
-      "failed_breakout": false,
-      "confluence": {
-        "confluence_score": 90.1,
-        "conf_trend": 100.0,
-        "conf_momentum": 90.9,
-        "conf_overlap": 98.5,
-        "conf_volume": 94.4,
-        "indicators_computed": 403
-      },
-      "score_breakdown": {
-        "technical_pts": 34.0,
-        "relative_strength_pts": 15.3,
-        "fundamental_pts": 15.3,
-        "sector_pts": 3.6,
-        "event_pts": 8.5,
-        "confluence_pts": 13.5,
-        "weighted": 90.2,
-        "penalty": 0.0,
-        "final": 90.2
-      },
-      "fundamentals": {
-        "roe_pct": 25.415,
-        "debt_to_equity": 0.2159,
-        "revenue_growth_pct": 24.5,
-        "eps_growth_pct": 19.3,
-        "profit_margin_pct": 17.179,
-        "pe": 93.88435,
-        "market_cap_cr": 17476.3884544,
-        "trailing_eps": 40.47,
-        "loss_making": false
-      },
-      "events": {
-        "next_earnings": null,
-        "ex_dividend": "2026-09-11"
-      },
-      "metrics": {
-        "breakout_level": 3694.8,
-        "extension_pct": 2.83,
-        "volume_ratio": 3.04,
-        "breakout_grade": "Solid",
-        "clears_60d_close_high": true,
-        "rsi": 71.1,
-        "adx": 27.2,
-        "pct_of_52w_high": 98.5,
-        "rs_line_new_high": true,
-        "rs_excess_20d_pct": 20.5
-      },
-      "risks": [
-        "RSI 71 — short-term overbought.",
-        "Rich valuation: P/E 94 > 60 — less margin for error on bad news."
-      ],
-      "rejected_reason": "portfolio: max open positions (6) reached"
-    },
-    {
-      "symbol": "AETHER",
-      "sector": "Chemicals",
-      "as_of": "2026-12-18",
-      "close": 2015.6,
-      "setup_type": "Breakout",
-      "technical_score": 100.0,
-      "rs_percentile": 91.2,
-      "rs_excess_pct": 14.92,
-      "sector_score": 71.4,
-      "fundamental_score": 65.0,
-      "event_score": 100.0,
-      "confluence_score": 95.6,
-      "penalty": 0.0,
-      "final_score": 89.5,
-      "action": "WATCH",
-      "breakout_grade": "Unconfirmed",
-      "live_status": "Held",
-      "follow_through": "Strong",
-      "loss_making": false,
-      "failed_breakout": false,
-      "confluence": {
-        "confluence_score": 95.6,
-        "conf_trend": 100.0,
-        "conf_momentum": 90.9,
-        "conf_overlap": 97.0,
-        "conf_volume": 94.4,
-        "indicators_computed": 403
-      },
-      "score_breakdown": {
-        "technical_pts": 34.0,
-        "relative_strength_pts": 15.5,
-        "fundamental_pts": 11.1,
-        "sector_pts": 6.1,
-        "event_pts": 8.5,
         "confluence_pts": 14.3,
-        "weighted": 89.5,
+        "weighted": 85.7,
         "penalty": 0.0,
-        "final": 89.5
+        "final": 85.7
       },
       "fundamentals": {
-        "roe_pct": 10.127,
-        "debt_to_equity": 0.26031,
-        "revenue_growth_pct": 26.200000000000003,
-        "eps_growth_pct": 25.6,
-        "profit_margin_pct": 19.131999999999998,
-        "pe": 107.44136,
-        "market_cap_cr": 26759.348224,
-        "trailing_eps": 18.76,
+        "roe_pct": null,
+        "debt_to_equity": null,
+        "revenue_growth_pct": null,
+        "eps_growth_pct": null,
+        "profit_margin_pct": null,
+        "pe": null,
+        "market_cap_cr": null,
+        "trailing_eps": null,
         "loss_making": false
       },
       "events": {
@@ -2002,22 +1743,22 @@
         "ex_dividend": null
       },
       "metrics": {
-        "breakout_level": 1996.0,
-        "extension_pct": 0.98,
-        "volume_ratio": 1.62,
-        "breakout_grade": "Unconfirmed",
+        "breakout_level": 1535.8,
+        "extension_pct": 3.5,
+        "volume_ratio": 4.69,
+        "breakout_grade": "Extended",
         "clears_60d_close_high": true,
-        "rsi": 68.8,
-        "adx": 28.9,
-        "pct_of_52w_high": 98.9,
-        "rs_line_new_high": false,
-        "rs_excess_20d_pct": 17.97
+        "rsi": 78.4,
+        "adx": 44.8,
+        "pct_of_52w_high": 99.7,
+        "rs_line_new_high": true,
+        "rs_excess_20d_pct": 11.22
       },
       "risks": [
-        "Breakout volume is adequate but not exceptional (< 2× average).",
-        "Rich valuation: P/E 107 > 60 — less margin for error on bad news."
+        "RSI 78 — short-term overbought.",
+        "Breakout graded Extended (RSI ≥ 75 or > 5% above level) — wait for a pullback."
       ],
-      "rejected_reason": "portfolio: max open positions (6) reached"
+      "rejected_reason": "breakout Extended (RSI ≥ 75 or > 5% above level) — wait for a pullback"
     },
     {
       "symbol": "AUROPHARMA",
@@ -2029,11 +1770,11 @@
       "rs_percentile": 80.2,
       "rs_excess_pct": 7.06,
       "sector_score": 100.0,
-      "fundamental_score": 75.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 90.4,
       "penalty": 0.0,
-      "final_score": 89.5,
+      "final_score": 85.2,
       "action": "WATCH",
       "breakout_grade": "",
       "live_status": "",
@@ -2051,28 +1792,28 @@
       "score_breakdown": {
         "technical_pts": 32.5,
         "relative_strength_pts": 13.6,
-        "fundamental_pts": 12.8,
+        "fundamental_pts": 8.5,
         "sector_pts": 8.5,
         "event_pts": 8.5,
         "confluence_pts": 13.6,
-        "weighted": 89.5,
+        "weighted": 85.2,
         "penalty": 0.0,
-        "final": 89.5
+        "final": 85.2
       },
       "fundamentals": {
-        "roe_pct": 10.712000000000002,
-        "debt_to_equity": 0.21904,
-        "revenue_growth_pct": 23.9,
-        "eps_growth_pct": 33.900000000000006,
-        "profit_margin_pct": 10.8100004,
-        "pe": 28.031382,
-        "market_cap_cr": 111013.4226944,
-        "trailing_eps": 68.83,
+        "roe_pct": null,
+        "debt_to_equity": null,
+        "revenue_growth_pct": null,
+        "eps_growth_pct": null,
+        "profit_margin_pct": null,
+        "pe": null,
+        "market_cap_cr": null,
+        "trailing_eps": null,
         "loss_making": false
       },
       "events": {
-        "next_earnings": "2027-02-09",
-        "ex_dividend": "2026-11-11"
+        "next_earnings": null,
+        "ex_dividend": null
       },
       "metrics": {
         "pivot": 1956.4,
@@ -2088,6 +1829,358 @@
       "rejected_reason": "portfolio: max open positions (6) reached"
     },
     {
+      "symbol": "KPRMILL",
+      "sector": "Textiles",
+      "as_of": "2026-12-18",
+      "close": 1258.9,
+      "setup_type": "Pre-Breakout",
+      "technical_score": 100.0,
+      "rs_percentile": 75.2,
+      "rs_excess_pct": 1.45,
+      "sector_score": 95.2,
+      "fundamental_score": 50.0,
+      "event_score": 100.0,
+      "confluence_score": 84.0,
+      "penalty": 0.0,
+      "final_score": 84.5,
+      "action": "WATCH",
+      "breakout_grade": "",
+      "live_status": "",
+      "follow_through": "Strong",
+      "loss_making": false,
+      "failed_breakout": false,
+      "confluence": {
+        "confluence_score": 84.0,
+        "conf_trend": 92.3,
+        "conf_momentum": 89.1,
+        "conf_overlap": 93.9,
+        "conf_volume": 77.8,
+        "indicators_computed": 403
+      },
+      "score_breakdown": {
+        "technical_pts": 34.0,
+        "relative_strength_pts": 12.8,
+        "fundamental_pts": 8.5,
+        "sector_pts": 8.1,
+        "event_pts": 8.5,
+        "confluence_pts": 12.6,
+        "weighted": 84.5,
+        "penalty": 0.0,
+        "final": 84.5
+      },
+      "fundamentals": {
+        "roe_pct": null,
+        "debt_to_equity": null,
+        "revenue_growth_pct": null,
+        "eps_growth_pct": null,
+        "profit_margin_pct": null,
+        "pe": null,
+        "market_cap_cr": null,
+        "trailing_eps": null,
+        "loss_making": false
+      },
+      "events": {
+        "next_earnings": null,
+        "ex_dividend": null
+      },
+      "metrics": {
+        "pivot": 1277.0,
+        "dist_to_pivot_pct": 1.44,
+        "base_depth_pct": 8.97,
+        "rsi": 66.3,
+        "adx": 29.7,
+        "pct_of_52w_high": 94.6,
+        "rs_line_new_high": false,
+        "rs_excess_20d_pct": 5.0
+      },
+      "risks": [],
+      "rejected_reason": "portfolio: max open positions (6) reached"
+    },
+    {
+      "symbol": "HONASA",
+      "sector": "Fast Moving Consumer Goods",
+      "as_of": "2026-12-18",
+      "close": 572.3,
+      "setup_type": "Breakout",
+      "technical_score": 95.7,
+      "rs_percentile": 84.5,
+      "rs_excess_pct": 11.13,
+      "sector_score": 66.7,
+      "fundamental_score": 50.0,
+      "event_score": 100.0,
+      "confluence_score": 93.2,
+      "penalty": 0.0,
+      "final_score": 83.6,
+      "action": "WATCH",
+      "breakout_grade": "Unconfirmed",
+      "live_status": "Held",
+      "follow_through": "Partial",
+      "loss_making": false,
+      "failed_breakout": false,
+      "confluence": {
+        "confluence_score": 93.2,
+        "conf_trend": 100.0,
+        "conf_momentum": 80.0,
+        "conf_overlap": 98.5,
+        "conf_volume": 94.4,
+        "indicators_computed": 403
+      },
+      "score_breakdown": {
+        "technical_pts": 32.5,
+        "relative_strength_pts": 14.4,
+        "fundamental_pts": 8.5,
+        "sector_pts": 5.7,
+        "event_pts": 8.5,
+        "confluence_pts": 14.0,
+        "weighted": 83.6,
+        "penalty": 0.0,
+        "final": 83.6
+      },
+      "fundamentals": {
+        "roe_pct": null,
+        "debt_to_equity": null,
+        "revenue_growth_pct": null,
+        "eps_growth_pct": null,
+        "profit_margin_pct": null,
+        "pe": null,
+        "market_cap_cr": null,
+        "trailing_eps": null,
+        "loss_making": false
+      },
+      "events": {
+        "next_earnings": null,
+        "ex_dividend": null
+      },
+      "metrics": {
+        "breakout_level": 572.0,
+        "extension_pct": 0.05,
+        "volume_ratio": 2.44,
+        "breakout_grade": "Unconfirmed",
+        "clears_60d_close_high": true,
+        "rsi": 66.7,
+        "adx": 31.7,
+        "pct_of_52w_high": 98.5,
+        "rs_line_new_high": true,
+        "rs_excess_20d_pct": 7.21
+      },
+      "risks": [],
+      "rejected_reason": "portfolio: max open positions (6) reached"
+    },
+    {
+      "symbol": "SHAILY",
+      "sector": "Unclassified",
+      "as_of": "2026-12-18",
+      "close": 3799.5,
+      "setup_type": "Breakout",
+      "technical_score": 100.0,
+      "rs_percentile": 89.8,
+      "rs_excess_pct": 11.86,
+      "sector_score": 42.9,
+      "fundamental_score": 50.0,
+      "event_score": 100.0,
+      "confluence_score": 90.1,
+      "penalty": 0.0,
+      "final_score": 83.4,
+      "action": "WATCH",
+      "breakout_grade": "Solid",
+      "live_status": "Held",
+      "follow_through": "Strong",
+      "loss_making": false,
+      "failed_breakout": false,
+      "confluence": {
+        "confluence_score": 90.1,
+        "conf_trend": 100.0,
+        "conf_momentum": 90.9,
+        "conf_overlap": 98.5,
+        "conf_volume": 94.4,
+        "indicators_computed": 403
+      },
+      "score_breakdown": {
+        "technical_pts": 34.0,
+        "relative_strength_pts": 15.3,
+        "fundamental_pts": 8.5,
+        "sector_pts": 3.6,
+        "event_pts": 8.5,
+        "confluence_pts": 13.5,
+        "weighted": 83.4,
+        "penalty": 0.0,
+        "final": 83.4
+      },
+      "fundamentals": {
+        "roe_pct": null,
+        "debt_to_equity": null,
+        "revenue_growth_pct": null,
+        "eps_growth_pct": null,
+        "profit_margin_pct": null,
+        "pe": null,
+        "market_cap_cr": null,
+        "trailing_eps": null,
+        "loss_making": false
+      },
+      "events": {
+        "next_earnings": null,
+        "ex_dividend": null
+      },
+      "metrics": {
+        "breakout_level": 3694.8,
+        "extension_pct": 2.83,
+        "volume_ratio": 3.04,
+        "breakout_grade": "Solid",
+        "clears_60d_close_high": true,
+        "rsi": 71.1,
+        "adx": 27.2,
+        "pct_of_52w_high": 98.5,
+        "rs_line_new_high": true,
+        "rs_excess_20d_pct": 20.5
+      },
+      "risks": [
+        "RSI 71 — short-term overbought."
+      ],
+      "rejected_reason": "portfolio: max open positions (6) reached"
+    },
+    {
+      "symbol": "MANKIND",
+      "sector": "Healthcare",
+      "as_of": "2026-12-18",
+      "close": 2832.5,
+      "setup_type": "Pre-Breakout",
+      "technical_score": 85.7,
+      "rs_percentile": 87.2,
+      "rs_excess_pct": 15.3,
+      "sector_score": 100.0,
+      "fundamental_score": 50.0,
+      "event_score": 100.0,
+      "confluence_score": 89.1,
+      "penalty": 0.0,
+      "final_score": 82.8,
+      "action": "WATCH",
+      "breakout_grade": "",
+      "live_status": "",
+      "follow_through": "Partial",
+      "loss_making": false,
+      "failed_breakout": false,
+      "confluence": {
+        "confluence_score": 89.1,
+        "conf_trend": 92.3,
+        "conf_momentum": 81.8,
+        "conf_overlap": 87.9,
+        "conf_volume": 94.4,
+        "indicators_computed": 403
+      },
+      "score_breakdown": {
+        "technical_pts": 29.1,
+        "relative_strength_pts": 14.8,
+        "fundamental_pts": 8.5,
+        "sector_pts": 8.5,
+        "event_pts": 8.5,
+        "confluence_pts": 13.4,
+        "weighted": 82.8,
+        "penalty": 0.0,
+        "final": 82.8
+      },
+      "fundamentals": {
+        "roe_pct": null,
+        "debt_to_equity": null,
+        "revenue_growth_pct": null,
+        "eps_growth_pct": null,
+        "profit_margin_pct": null,
+        "pe": null,
+        "market_cap_cr": null,
+        "trailing_eps": null,
+        "loss_making": false
+      },
+      "events": {
+        "next_earnings": null,
+        "ex_dividend": null
+      },
+      "metrics": {
+        "pivot": 2864.7,
+        "dist_to_pivot_pct": 1.14,
+        "base_depth_pct": 9.91,
+        "rsi": 70.0,
+        "adx": 44.5,
+        "pct_of_52w_high": 98.9,
+        "rs_line_new_high": false,
+        "rs_excess_20d_pct": 6.9
+      },
+      "risks": [
+        "RSI 70 — short-term overbought."
+      ],
+      "rejected_reason": "portfolio: max open positions (6) reached"
+    },
+    {
+      "symbol": "GROWW",
+      "sector": "Financial Services",
+      "as_of": "2026-12-18",
+      "close": 246.12,
+      "setup_type": "Breakout",
+      "technical_score": 95.7,
+      "rs_percentile": 90.5,
+      "rs_excess_pct": 18.89,
+      "sector_score": 38.1,
+      "fundamental_score": 50.0,
+      "event_score": 100.0,
+      "confluence_score": 95.3,
+      "penalty": 0.0,
+      "final_score": 82.5,
+      "action": "WATCH",
+      "breakout_grade": "Unconfirmed",
+      "live_status": "Held",
+      "follow_through": "Partial",
+      "loss_making": false,
+      "failed_breakout": false,
+      "confluence": {
+        "confluence_score": 95.3,
+        "conf_trend": 92.3,
+        "conf_momentum": 85.5,
+        "conf_overlap": 98.5,
+        "conf_volume": 100.0,
+        "indicators_computed": 403
+      },
+      "score_breakdown": {
+        "technical_pts": 32.5,
+        "relative_strength_pts": 15.4,
+        "fundamental_pts": 8.5,
+        "sector_pts": 3.2,
+        "event_pts": 8.5,
+        "confluence_pts": 14.3,
+        "weighted": 82.5,
+        "penalty": 0.0,
+        "final": 82.5
+      },
+      "fundamentals": {
+        "roe_pct": null,
+        "debt_to_equity": null,
+        "revenue_growth_pct": null,
+        "eps_growth_pct": null,
+        "profit_margin_pct": null,
+        "pe": null,
+        "market_cap_cr": null,
+        "trailing_eps": null,
+        "loss_making": false
+      },
+      "events": {
+        "next_earnings": null,
+        "ex_dividend": null
+      },
+      "metrics": {
+        "breakout_level": 242.88,
+        "extension_pct": 1.33,
+        "volume_ratio": 2.03,
+        "breakout_grade": "Unconfirmed",
+        "clears_60d_close_high": true,
+        "rsi": 71.8,
+        "adx": 42.5,
+        "pct_of_52w_high": 99.6,
+        "rs_line_new_high": true,
+        "rs_excess_20d_pct": 10.58
+      },
+      "risks": [
+        "RSI 72 — short-term overbought."
+      ],
+      "rejected_reason": "portfolio: max open positions (6) reached"
+    },
+    {
       "symbol": "AEGISLOG",
       "sector": "Oil Gas & Consumable Fuels",
       "as_of": "2026-12-18",
@@ -2097,11 +2190,11 @@
       "rs_percentile": 75.2,
       "rs_excess_pct": -4.49,
       "sector_score": 52.4,
-      "fundamental_score": 85.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 94.2,
       "penalty": 0.0,
-      "final_score": 88.3,
+      "final_score": 82.4,
       "action": "WATCH",
       "breakout_grade": "Unconfirmed",
       "live_status": "Held",
@@ -2119,28 +2212,28 @@
       "score_breakdown": {
         "technical_pts": 34.0,
         "relative_strength_pts": 12.8,
-        "fundamental_pts": 14.5,
+        "fundamental_pts": 8.5,
         "sector_pts": 4.5,
         "event_pts": 8.5,
         "confluence_pts": 14.1,
-        "weighted": 88.3,
+        "weighted": 82.4,
         "penalty": 0.0,
-        "final": 88.3
+        "final": 82.4
       },
       "fundamentals": {
-        "roe_pct": 17.274,
-        "debt_to_equity": 0.5101,
-        "revenue_growth_pct": -3.5000000000000004,
-        "eps_growth_pct": 44.9,
-        "profit_margin_pct": 14.985999999999999,
-        "pe": 38.68809,
-        "market_cap_cr": 55795.87584,
-        "trailing_eps": 37.96,
+        "roe_pct": null,
+        "debt_to_equity": null,
+        "revenue_growth_pct": null,
+        "eps_growth_pct": null,
+        "profit_margin_pct": null,
+        "pe": null,
+        "market_cap_cr": null,
+        "trailing_eps": null,
         "loss_making": false
       },
       "events": {
         "next_earnings": null,
-        "ex_dividend": "2026-07-10"
+        "ex_dividend": null
       },
       "metrics": {
         "breakout_level": 1435.4,
@@ -2162,6 +2255,501 @@
       "rejected_reason": "portfolio: max open positions (6) reached"
     },
     {
+      "symbol": "BSE",
+      "sector": "Financial Services",
+      "as_of": "2026-12-18",
+      "close": 4317.1,
+      "setup_type": "Breakout",
+      "technical_score": 95.7,
+      "rs_percentile": 92.9,
+      "rs_excess_pct": 22.43,
+      "sector_score": 38.1,
+      "fundamental_score": 50.0,
+      "event_score": 100.0,
+      "confluence_score": 91.8,
+      "penalty": 0.0,
+      "final_score": 82.3,
+      "action": "WATCH",
+      "breakout_grade": "Unconfirmed",
+      "live_status": "Held",
+      "follow_through": "Partial",
+      "loss_making": false,
+      "failed_breakout": false,
+      "confluence": {
+        "confluence_score": 91.8,
+        "conf_trend": 100.0,
+        "conf_momentum": 80.0,
+        "conf_overlap": 98.5,
+        "conf_volume": 88.9,
+        "indicators_computed": 403
+      },
+      "score_breakdown": {
+        "technical_pts": 32.5,
+        "relative_strength_pts": 15.8,
+        "fundamental_pts": 8.5,
+        "sector_pts": 3.2,
+        "event_pts": 8.5,
+        "confluence_pts": 13.8,
+        "weighted": 82.3,
+        "penalty": 0.0,
+        "final": 82.3
+      },
+      "fundamentals": {
+        "roe_pct": null,
+        "debt_to_equity": null,
+        "revenue_growth_pct": null,
+        "eps_growth_pct": null,
+        "profit_margin_pct": null,
+        "pe": null,
+        "market_cap_cr": null,
+        "trailing_eps": null,
+        "loss_making": false
+      },
+      "events": {
+        "next_earnings": null,
+        "ex_dividend": null
+      },
+      "metrics": {
+        "breakout_level": 4175.0,
+        "extension_pct": 3.4,
+        "volume_ratio": 4.75,
+        "breakout_grade": "Unconfirmed",
+        "clears_60d_close_high": true,
+        "rsi": 67.2,
+        "adx": 43.4,
+        "pct_of_52w_high": 97.3,
+        "rs_line_new_high": true,
+        "rs_excess_20d_pct": 13.82
+      },
+      "risks": [],
+      "rejected_reason": "portfolio: max open positions (6) reached"
+    },
+    {
+      "symbol": "AKUMS",
+      "sector": "Unclassified",
+      "as_of": "2026-12-18",
+      "close": 937.55,
+      "setup_type": "Breakout",
+      "technical_score": 93.5,
+      "rs_percentile": 89.2,
+      "rs_excess_pct": 10.63,
+      "sector_score": 42.9,
+      "fundamental_score": 50.0,
+      "event_score": 100.0,
+      "confluence_score": 92.4,
+      "penalty": 0.0,
+      "final_score": 81.5,
+      "action": "WATCH",
+      "breakout_grade": "Unconfirmed",
+      "live_status": "Held",
+      "follow_through": "Strong",
+      "loss_making": false,
+      "failed_breakout": false,
+      "confluence": {
+        "confluence_score": 92.4,
+        "conf_trend": 92.3,
+        "conf_momentum": 96.4,
+        "conf_overlap": 95.5,
+        "conf_volume": 94.4,
+        "indicators_computed": 403
+      },
+      "score_breakdown": {
+        "technical_pts": 31.8,
+        "relative_strength_pts": 15.2,
+        "fundamental_pts": 8.5,
+        "sector_pts": 3.6,
+        "event_pts": 8.5,
+        "confluence_pts": 13.9,
+        "weighted": 81.5,
+        "penalty": 0.0,
+        "final": 81.5
+      },
+      "fundamentals": {
+        "roe_pct": null,
+        "debt_to_equity": null,
+        "revenue_growth_pct": null,
+        "eps_growth_pct": null,
+        "profit_margin_pct": null,
+        "pe": null,
+        "market_cap_cr": null,
+        "trailing_eps": null,
+        "loss_making": false
+      },
+      "events": {
+        "next_earnings": null,
+        "ex_dividend": null
+      },
+      "metrics": {
+        "breakout_level": 922.0,
+        "extension_pct": 1.69,
+        "volume_ratio": 1.84,
+        "breakout_grade": "Unconfirmed",
+        "clears_60d_close_high": true,
+        "rsi": 73.8,
+        "adx": 37.0,
+        "pct_of_52w_high": 98.9,
+        "rs_line_new_high": true,
+        "rs_excess_20d_pct": 30.68
+      },
+      "risks": [
+        "RSI 74 — short-term overbought.",
+        "Breakout volume is adequate but not exceptional (< 2× average)."
+      ],
+      "rejected_reason": "portfolio: max open positions (6) reached"
+    },
+    {
+      "symbol": "PERSISTENT",
+      "sector": "Information Technology",
+      "as_of": "2026-12-18",
+      "close": 6429.0,
+      "setup_type": "Pre-Breakout",
+      "technical_score": 91.3,
+      "rs_percentile": 82.3,
+      "rs_excess_pct": 7.37,
+      "sector_score": 76.2,
+      "fundamental_score": 50.0,
+      "event_score": 100.0,
+      "confluence_score": 81.8,
+      "penalty": 0.0,
+      "final_score": 80.8,
+      "action": "WATCH",
+      "breakout_grade": "",
+      "live_status": "",
+      "follow_through": "Partial",
+      "loss_making": false,
+      "failed_breakout": false,
+      "confluence": {
+        "confluence_score": 81.8,
+        "conf_trend": 61.5,
+        "conf_momentum": 78.2,
+        "conf_overlap": 98.5,
+        "conf_volume": 88.9,
+        "indicators_computed": 403
+      },
+      "score_breakdown": {
+        "technical_pts": 31.0,
+        "relative_strength_pts": 14.0,
+        "fundamental_pts": 8.5,
+        "sector_pts": 6.5,
+        "event_pts": 8.5,
+        "confluence_pts": 12.3,
+        "weighted": 80.8,
+        "penalty": 0.0,
+        "final": 80.8
+      },
+      "fundamentals": {
+        "roe_pct": null,
+        "debt_to_equity": null,
+        "revenue_growth_pct": null,
+        "eps_growth_pct": null,
+        "profit_margin_pct": null,
+        "pe": null,
+        "market_cap_cr": null,
+        "trailing_eps": null,
+        "loss_making": false
+      },
+      "events": {
+        "next_earnings": null,
+        "ex_dividend": null
+      },
+      "metrics": {
+        "pivot": 6505.0,
+        "dist_to_pivot_pct": 1.18,
+        "base_depth_pct": 11.46,
+        "rsi": 59.0,
+        "adx": 19.8,
+        "pct_of_52w_high": 98.1,
+        "rs_line_new_high": false,
+        "rs_excess_20d_pct": 8.5
+      },
+      "risks": [],
+      "rejected_reason": "portfolio: max open positions (6) reached"
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "sector": "Financial Services",
+      "as_of": "2026-12-18",
+      "close": 1015.45,
+      "setup_type": "Breakout",
+      "technical_score": 100.0,
+      "rs_percentile": 72.2,
+      "rs_excess_pct": -3.53,
+      "sector_score": 38.1,
+      "fundamental_score": 50.0,
+      "event_score": 100.0,
+      "confluence_score": 95.4,
+      "penalty": 0.0,
+      "final_score": 80.8,
+      "action": "WATCH",
+      "breakout_grade": "Unconfirmed",
+      "live_status": "Held",
+      "follow_through": "Strong",
+      "loss_making": false,
+      "failed_breakout": false,
+      "confluence": {
+        "confluence_score": 95.4,
+        "conf_trend": 92.3,
+        "conf_momentum": 90.9,
+        "conf_overlap": 98.5,
+        "conf_volume": 100.0,
+        "indicators_computed": 403
+      },
+      "score_breakdown": {
+        "technical_pts": 34.0,
+        "relative_strength_pts": 12.3,
+        "fundamental_pts": 8.5,
+        "sector_pts": 3.2,
+        "event_pts": 8.5,
+        "confluence_pts": 14.3,
+        "weighted": 80.8,
+        "penalty": 0.0,
+        "final": 80.8
+      },
+      "fundamentals": {
+        "roe_pct": null,
+        "debt_to_equity": null,
+        "revenue_growth_pct": null,
+        "eps_growth_pct": null,
+        "profit_margin_pct": null,
+        "pe": null,
+        "market_cap_cr": null,
+        "trailing_eps": null,
+        "loss_making": false
+      },
+      "events": {
+        "next_earnings": null,
+        "ex_dividend": null
+      },
+      "metrics": {
+        "breakout_level": 1011.65,
+        "extension_pct": 0.38,
+        "volume_ratio": 2.47,
+        "breakout_grade": "Unconfirmed",
+        "clears_60d_close_high": true,
+        "rsi": 65.1,
+        "adx": 35.6,
+        "pct_of_52w_high": 94.2,
+        "rs_line_new_high": false,
+        "rs_excess_20d_pct": 9.1
+      },
+      "risks": [],
+      "rejected_reason": "portfolio: max open positions (6) reached"
+    },
+    {
+      "symbol": "SHREEJISPG",
+      "sector": "Unclassified",
+      "as_of": "2026-12-18",
+      "close": 958.3,
+      "setup_type": "Breakout",
+      "technical_score": 95.7,
+      "rs_percentile": 89.2,
+      "rs_excess_pct": 28.03,
+      "sector_score": 42.9,
+      "fundamental_score": 50.0,
+      "event_score": 100.0,
+      "confluence_score": 82.2,
+      "penalty": 0.0,
+      "final_score": 80.7,
+      "action": "WATCH",
+      "breakout_grade": "Unconfirmed",
+      "live_status": "Held",
+      "follow_through": "Partial",
+      "loss_making": false,
+      "failed_breakout": false,
+      "confluence": {
+        "confluence_score": 82.2,
+        "conf_trend": 100.0,
+        "conf_momentum": 69.1,
+        "conf_overlap": 98.5,
+        "conf_volume": 61.1,
+        "indicators_computed": 403
+      },
+      "score_breakdown": {
+        "technical_pts": 32.5,
+        "relative_strength_pts": 15.2,
+        "fundamental_pts": 8.5,
+        "sector_pts": 3.6,
+        "event_pts": 8.5,
+        "confluence_pts": 12.3,
+        "weighted": 80.7,
+        "penalty": 0.0,
+        "final": 80.7
+      },
+      "fundamentals": {
+        "roe_pct": null,
+        "debt_to_equity": null,
+        "revenue_growth_pct": null,
+        "eps_growth_pct": null,
+        "profit_margin_pct": null,
+        "pe": null,
+        "market_cap_cr": null,
+        "trailing_eps": null,
+        "loss_making": false
+      },
+      "events": {
+        "next_earnings": null,
+        "ex_dividend": null
+      },
+      "metrics": {
+        "breakout_level": 944.9,
+        "extension_pct": 1.42,
+        "volume_ratio": 2.54,
+        "breakout_grade": "Unconfirmed",
+        "clears_60d_close_high": true,
+        "rsi": 67.9,
+        "adx": 34.4,
+        "pct_of_52w_high": 99.0,
+        "rs_line_new_high": true,
+        "rs_excess_20d_pct": 4.9
+      },
+      "risks": [],
+      "rejected_reason": "portfolio: max open positions (6) reached"
+    },
+    {
+      "symbol": "SOLARA",
+      "sector": "Unclassified",
+      "as_of": "2026-12-18",
+      "close": 796.55,
+      "setup_type": "Breakout",
+      "technical_score": 93.5,
+      "rs_percentile": 81.1,
+      "rs_excess_pct": 1.14,
+      "sector_score": 42.9,
+      "fundamental_score": 50.0,
+      "event_score": 100.0,
+      "confluence_score": 95.4,
+      "penalty": 0.0,
+      "final_score": 80.5,
+      "action": "WATCH",
+      "breakout_grade": "Extended",
+      "live_status": "Held",
+      "follow_through": "Strong",
+      "loss_making": false,
+      "failed_breakout": false,
+      "confluence": {
+        "confluence_score": 95.4,
+        "conf_trend": 92.3,
+        "conf_momentum": 90.9,
+        "conf_overlap": 98.5,
+        "conf_volume": 100.0,
+        "indicators_computed": 403
+      },
+      "score_breakdown": {
+        "technical_pts": 31.8,
+        "relative_strength_pts": 13.8,
+        "fundamental_pts": 8.5,
+        "sector_pts": 3.6,
+        "event_pts": 8.5,
+        "confluence_pts": 14.3,
+        "weighted": 80.5,
+        "penalty": 0.0,
+        "final": 80.5
+      },
+      "fundamentals": {
+        "roe_pct": null,
+        "debt_to_equity": null,
+        "revenue_growth_pct": null,
+        "eps_growth_pct": null,
+        "profit_margin_pct": null,
+        "pe": null,
+        "market_cap_cr": null,
+        "trailing_eps": null,
+        "loss_making": false
+      },
+      "events": {
+        "next_earnings": null,
+        "ex_dividend": null
+      },
+      "metrics": {
+        "breakout_level": 771.8,
+        "extension_pct": 3.21,
+        "volume_ratio": 3.23,
+        "breakout_grade": "Extended",
+        "clears_60d_close_high": true,
+        "rsi": 77.6,
+        "adx": 21.0,
+        "pct_of_52w_high": 99.6,
+        "rs_line_new_high": false,
+        "rs_excess_20d_pct": 23.5
+      },
+      "risks": [
+        "RSI 78 — short-term overbought.",
+        "Breakout graded Extended (RSI ≥ 75 or > 5% above level) — wait for a pullback.",
+        "High volatility (ATR 4.0% of price)."
+      ],
+      "rejected_reason": "breakout Extended (RSI ≥ 75 or > 5% above level) — wait for a pullback"
+    },
+    {
+      "symbol": "GRAPHITE",
+      "sector": "Capital Goods",
+      "as_of": "2026-12-18",
+      "close": 868.35,
+      "setup_type": "Breakout",
+      "technical_score": 98.7,
+      "rs_percentile": 73.5,
+      "rs_excess_pct": -2.95,
+      "sector_score": 33.3,
+      "fundamental_score": 50.0,
+      "event_score": 100.0,
+      "confluence_score": 88.2,
+      "penalty": 0.0,
+      "final_score": 79.1,
+      "action": "WATCH",
+      "breakout_grade": "Fresh",
+      "live_status": "Held",
+      "follow_through": "Partial",
+      "loss_making": false,
+      "failed_breakout": false,
+      "confluence": {
+        "confluence_score": 88.2,
+        "conf_trend": 100.0,
+        "conf_momentum": 65.5,
+        "conf_overlap": 98.5,
+        "conf_volume": 88.9,
+        "indicators_computed": 403
+      },
+      "score_breakdown": {
+        "technical_pts": 33.6,
+        "relative_strength_pts": 12.5,
+        "fundamental_pts": 8.5,
+        "sector_pts": 2.8,
+        "event_pts": 8.5,
+        "confluence_pts": 13.2,
+        "weighted": 79.1,
+        "penalty": 0.0,
+        "final": 79.1
+      },
+      "fundamentals": {
+        "roe_pct": null,
+        "debt_to_equity": null,
+        "revenue_growth_pct": null,
+        "eps_growth_pct": null,
+        "profit_margin_pct": null,
+        "pe": null,
+        "market_cap_cr": null,
+        "trailing_eps": null,
+        "loss_making": false
+      },
+      "events": {
+        "next_earnings": null,
+        "ex_dividend": null
+      },
+      "metrics": {
+        "breakout_level": 851.85,
+        "extension_pct": 1.94,
+        "volume_ratio": 10.24,
+        "breakout_grade": "Fresh",
+        "clears_60d_close_high": true,
+        "rsi": 66.6,
+        "adx": 17.3,
+        "pct_of_52w_high": 99.3,
+        "rs_line_new_high": false,
+        "rs_excess_20d_pct": 9.74
+      },
+      "risks": [],
+      "rejected_reason": "portfolio: max open positions (6) reached"
+    },
+    {
       "symbol": "ZENSARTECH",
       "sector": "Information Technology",
       "as_of": "2026-12-18",
@@ -2171,11 +2759,11 @@
       "rs_percentile": 87.2,
       "rs_excess_pct": 14.01,
       "sector_score": 76.2,
-      "fundamental_score": 100.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 54.1,
       "penalty": 0.0,
-      "final_score": 87.5,
+      "final_score": 79.0,
       "action": "WATCH",
       "breakout_grade": "",
       "live_status": "",
@@ -2193,28 +2781,28 @@
       "score_breakdown": {
         "technical_pts": 32.5,
         "relative_strength_pts": 14.8,
-        "fundamental_pts": 17.0,
+        "fundamental_pts": 8.5,
         "sector_pts": 6.5,
         "event_pts": 8.5,
         "confluence_pts": 8.1,
-        "weighted": 87.5,
+        "weighted": 79.0,
         "penalty": 0.0,
-        "final": 87.5
+        "final": 79.0
       },
       "fundamentals": {
-        "roe_pct": 17.148,
-        "debt_to_equity": 0.01325,
-        "revenue_growth_pct": 11.5,
-        "eps_growth_pct": 4.3999999999999995,
-        "profit_margin_pct": 13.129,
-        "pe": 16.003988,
-        "market_cap_cr": 12762.8230656,
-        "trailing_eps": 35.11,
+        "roe_pct": null,
+        "debt_to_equity": null,
+        "revenue_growth_pct": null,
+        "eps_growth_pct": null,
+        "profit_margin_pct": null,
+        "pe": null,
+        "market_cap_cr": null,
+        "trailing_eps": null,
         "loss_making": false
       },
       "events": {
         "next_earnings": null,
-        "ex_dividend": "2026-07-17"
+        "ex_dividend": null
       },
       "metrics": {
         "dist_from_ema20_pct": 0.3,
@@ -2223,6 +2811,74 @@
         "pct_of_52w_high": 76.8,
         "rs_line_new_high": false,
         "rs_excess_20d_pct": 8.14
+      },
+      "risks": [],
+      "rejected_reason": "portfolio: max open positions (6) reached"
+    },
+    {
+      "symbol": "MOTILALOFS",
+      "sector": "Financial Services",
+      "as_of": "2026-12-18",
+      "close": 1316.7,
+      "setup_type": "Pre-Breakout",
+      "technical_score": 85.7,
+      "rs_percentile": 90.4,
+      "rs_excess_pct": 24.02,
+      "sector_score": 38.1,
+      "fundamental_score": 50.0,
+      "event_score": 100.0,
+      "confluence_score": 93.8,
+      "penalty": 0.0,
+      "final_score": 78.8,
+      "action": "WATCH",
+      "breakout_grade": "",
+      "live_status": "",
+      "follow_through": "Partial",
+      "loss_making": false,
+      "failed_breakout": false,
+      "confluence": {
+        "confluence_score": 93.8,
+        "conf_trend": 92.3,
+        "conf_momentum": 85.5,
+        "conf_overlap": 97.0,
+        "conf_volume": 94.4,
+        "indicators_computed": 403
+      },
+      "score_breakdown": {
+        "technical_pts": 29.1,
+        "relative_strength_pts": 15.4,
+        "fundamental_pts": 8.5,
+        "sector_pts": 3.2,
+        "event_pts": 8.5,
+        "confluence_pts": 14.1,
+        "weighted": 78.8,
+        "penalty": 0.0,
+        "final": 78.8
+      },
+      "fundamentals": {
+        "roe_pct": null,
+        "debt_to_equity": null,
+        "revenue_growth_pct": null,
+        "eps_growth_pct": null,
+        "profit_margin_pct": null,
+        "pe": null,
+        "market_cap_cr": null,
+        "trailing_eps": null,
+        "loss_making": false
+      },
+      "events": {
+        "next_earnings": null,
+        "ex_dividend": null
+      },
+      "metrics": {
+        "pivot": 1330.0,
+        "dist_to_pivot_pct": 1.01,
+        "base_depth_pct": 10.88,
+        "rsi": 67.3,
+        "adx": 45.7,
+        "pct_of_52w_high": 99.0,
+        "rs_line_new_high": true,
+        "rs_excess_20d_pct": 7.94
       },
       "risks": [],
       "rejected_reason": "portfolio: max open positions (6) reached"
@@ -2237,11 +2893,11 @@
       "rs_percentile": 86.2,
       "rs_excess_pct": 9.29,
       "sector_score": 33.3,
-      "fundamental_score": 100.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 91.5,
       "penalty": 0.0,
-      "final_score": 87.0,
+      "final_score": 78.5,
       "action": "WATCH",
       "breakout_grade": "Unconfirmed",
       "live_status": "Held",
@@ -2259,28 +2915,28 @@
       "score_breakdown": {
         "technical_pts": 30.3,
         "relative_strength_pts": 14.7,
-        "fundamental_pts": 17.0,
+        "fundamental_pts": 8.5,
         "sector_pts": 2.8,
         "event_pts": 8.5,
         "confluence_pts": 13.7,
-        "weighted": 87.0,
+        "weighted": 78.5,
         "penalty": 0.0,
-        "final": 87.0
+        "final": 78.5
       },
       "fundamentals": {
-        "roe_pct": 25.203999999999997,
-        "debt_to_equity": 0.06634000000000001,
-        "revenue_growth_pct": 19.1,
-        "eps_growth_pct": 82.3,
-        "profit_margin_pct": 14.371999999999998,
-        "pe": 32.166317,
-        "market_cap_cr": 16437.7133056,
-        "trailing_eps": 42.93,
+        "roe_pct": null,
+        "debt_to_equity": null,
+        "revenue_growth_pct": null,
+        "eps_growth_pct": null,
+        "profit_margin_pct": null,
+        "pe": null,
+        "market_cap_cr": null,
+        "trailing_eps": null,
         "loss_making": false
       },
       "events": {
         "next_earnings": null,
-        "ex_dividend": "2026-09-03"
+        "ex_dividend": null
       },
       "metrics": {
         "breakout_level": 1368.0,
@@ -2300,570 +2956,6 @@
       "rejected_reason": "portfolio: max open positions (6) reached"
     },
     {
-      "symbol": "PERSISTENT",
-      "sector": "Information Technology",
-      "as_of": "2026-12-18",
-      "close": 6429.0,
-      "setup_type": "Pre-Breakout",
-      "technical_score": 91.3,
-      "rs_percentile": 82.3,
-      "rs_excess_pct": 7.37,
-      "sector_score": 76.2,
-      "fundamental_score": 80.0,
-      "event_score": 100.0,
-      "confluence_score": 81.8,
-      "penalty": 0.0,
-      "final_score": 85.9,
-      "action": "WATCH",
-      "breakout_grade": "",
-      "live_status": "",
-      "follow_through": "Partial",
-      "loss_making": false,
-      "failed_breakout": false,
-      "confluence": {
-        "confluence_score": 81.8,
-        "conf_trend": 61.5,
-        "conf_momentum": 78.2,
-        "conf_overlap": 98.5,
-        "conf_volume": 88.9,
-        "indicators_computed": 403
-      },
-      "score_breakdown": {
-        "technical_pts": 31.0,
-        "relative_strength_pts": 14.0,
-        "fundamental_pts": 13.6,
-        "sector_pts": 6.5,
-        "event_pts": 8.5,
-        "confluence_pts": 12.3,
-        "weighted": 85.9,
-        "penalty": 0.0,
-        "final": 85.9
-      },
-      "fundamentals": {
-        "roe_pct": 22.918,
-        "debt_to_equity": 0.06695999999999999,
-        "revenue_growth_pct": 30.3,
-        "eps_growth_pct": -26.3,
-        "profit_margin_pct": 10.7329994,
-        "pe": 56.236877,
-        "market_cap_cr": 105816.7128064,
-        "trailing_eps": 114.32,
-        "loss_making": false
-      },
-      "events": {
-        "next_earnings": "2027-01-19",
-        "ex_dividend": "2026-07-27"
-      },
-      "metrics": {
-        "pivot": 6505.0,
-        "dist_to_pivot_pct": 1.18,
-        "base_depth_pct": 11.46,
-        "rsi": 59.0,
-        "adx": 19.8,
-        "pct_of_52w_high": 98.1,
-        "rs_line_new_high": false,
-        "rs_excess_20d_pct": 8.5
-      },
-      "risks": [],
-      "rejected_reason": "portfolio: max open positions (6) reached"
-    },
-    {
-      "symbol": "SOLARA",
-      "sector": "Healthcare",
-      "as_of": "2026-12-18",
-      "close": 796.55,
-      "setup_type": "Breakout",
-      "technical_score": 93.5,
-      "rs_percentile": 81.1,
-      "rs_excess_pct": 1.14,
-      "sector_score": 100.0,
-      "fundamental_score": 43.8,
-      "event_score": 100.0,
-      "confluence_score": 95.4,
-      "penalty": 0.0,
-      "final_score": 84.3,
-      "action": "WATCH",
-      "breakout_grade": "Extended",
-      "live_status": "Held",
-      "follow_through": "Strong",
-      "loss_making": false,
-      "failed_breakout": false,
-      "confluence": {
-        "confluence_score": 95.4,
-        "conf_trend": 92.3,
-        "conf_momentum": 90.9,
-        "conf_overlap": 98.5,
-        "conf_volume": 100.0,
-        "indicators_computed": 403
-      },
-      "score_breakdown": {
-        "technical_pts": 31.8,
-        "relative_strength_pts": 13.8,
-        "fundamental_pts": 7.4,
-        "sector_pts": 8.5,
-        "event_pts": 8.5,
-        "confluence_pts": 14.3,
-        "weighted": 84.3,
-        "penalty": 0.0,
-        "final": 84.3
-      },
-      "fundamentals": {
-        "roe_pct": 2.74,
-        "debt_to_equity": 0.41101,
-        "revenue_growth_pct": 33.1,
-        "eps_growth_pct": null,
-        "profit_margin_pct": 2.406,
-        "pe": 103.31387,
-        "market_cap_cr": 3844.0554496,
-        "trailing_eps": 7.71,
-        "loss_making": false
-      },
-      "events": {
-        "next_earnings": null,
-        "ex_dividend": "2021-08-18"
-      },
-      "metrics": {
-        "breakout_level": 771.8,
-        "extension_pct": 3.21,
-        "volume_ratio": 3.23,
-        "breakout_grade": "Extended",
-        "clears_60d_close_high": true,
-        "rsi": 77.6,
-        "adx": 21.0,
-        "pct_of_52w_high": 99.6,
-        "rs_line_new_high": false,
-        "rs_excess_20d_pct": 23.5
-      },
-      "risks": [
-        "RSI 78 — short-term overbought.",
-        "Breakout graded Extended (RSI ≥ 75 or > 5% above level) — wait for a pullback.",
-        "High volatility (ATR 4.0% of price).",
-        "Rich valuation: P/E 103 > 60 — less margin for error on bad news."
-      ],
-      "rejected_reason": "breakout Extended (RSI ≥ 75 or > 5% above level) — wait for a pullback"
-    },
-    {
-      "symbol": "SHREEJISPG",
-      "sector": "Industrials",
-      "as_of": "2026-12-18",
-      "close": 958.3,
-      "setup_type": "Breakout",
-      "technical_score": 95.7,
-      "rs_percentile": 89.2,
-      "rs_excess_pct": 28.03,
-      "sector_score": 42.9,
-      "fundamental_score": 70.0,
-      "event_score": 100.0,
-      "confluence_score": 82.2,
-      "penalty": 0.0,
-      "final_score": 84.1,
-      "action": "WATCH",
-      "breakout_grade": "Unconfirmed",
-      "live_status": "Held",
-      "follow_through": "Partial",
-      "loss_making": false,
-      "failed_breakout": false,
-      "confluence": {
-        "confluence_score": 82.2,
-        "conf_trend": 100.0,
-        "conf_momentum": 69.1,
-        "conf_overlap": 98.5,
-        "conf_volume": 61.1,
-        "indicators_computed": 403
-      },
-      "score_breakdown": {
-        "technical_pts": 32.5,
-        "relative_strength_pts": 15.2,
-        "fundamental_pts": 11.9,
-        "sector_pts": 3.6,
-        "event_pts": 8.5,
-        "confluence_pts": 12.3,
-        "weighted": 84.1,
-        "penalty": 0.0,
-        "final": 84.1
-      },
-      "fundamentals": {
-        "roe_pct": 19.363001,
-        "debt_to_equity": 0.32133,
-        "revenue_growth_pct": 39.5,
-        "eps_growth_pct": -18.7,
-        "profit_margin_pct": 18.72,
-        "pe": 101.40741,
-        "market_cap_cr": 15612.4561408,
-        "trailing_eps": 9.45,
-        "loss_making": false
-      },
-      "events": {
-        "next_earnings": null,
-        "ex_dividend": "2026-02-27"
-      },
-      "metrics": {
-        "breakout_level": 944.9,
-        "extension_pct": 1.42,
-        "volume_ratio": 2.54,
-        "breakout_grade": "Unconfirmed",
-        "clears_60d_close_high": true,
-        "rsi": 67.9,
-        "adx": 34.4,
-        "pct_of_52w_high": 99.0,
-        "rs_line_new_high": true,
-        "rs_excess_20d_pct": 4.9
-      },
-      "risks": [
-        "Rich valuation: P/E 101 > 60 — less margin for error on bad news."
-      ],
-      "rejected_reason": "portfolio: max open positions (6) reached"
-    },
-    {
-      "symbol": "CIPLA",
-      "sector": "Healthcare",
-      "as_of": "2026-12-18",
-      "close": 1589.5,
-      "setup_type": "Breakout",
-      "technical_score": 93.5,
-      "rs_percentile": 82.9,
-      "rs_excess_pct": 6.23,
-      "sector_score": 100.0,
-      "fundamental_score": 40.0,
-      "event_score": 100.0,
-      "confluence_score": 95.4,
-      "penalty": 0.0,
-      "final_score": 84.0,
-      "action": "WATCH",
-      "breakout_grade": "Extended",
-      "live_status": "Held",
-      "follow_through": "Strong",
-      "loss_making": false,
-      "failed_breakout": false,
-      "confluence": {
-        "confluence_score": 95.4,
-        "conf_trend": 92.3,
-        "conf_momentum": 96.4,
-        "conf_overlap": 98.5,
-        "conf_volume": 94.4,
-        "indicators_computed": 403
-      },
-      "score_breakdown": {
-        "technical_pts": 31.8,
-        "relative_strength_pts": 14.1,
-        "fundamental_pts": 6.8,
-        "sector_pts": 8.5,
-        "event_pts": 8.5,
-        "confluence_pts": 14.3,
-        "weighted": 84.0,
-        "penalty": 0.0,
-        "final": 84.0
-      },
-      "fundamentals": {
-        "roe_pct": 8.327,
-        "debt_to_equity": 0.01969,
-        "revenue_growth_pct": -1.0999999999999999,
-        "eps_growth_pct": -35.0,
-        "profit_margin_pct": 10.351,
-        "pe": 44.349888,
-        "market_cap_cr": 128414.4234496,
-        "trailing_eps": 35.84,
-        "loss_making": false
-      },
-      "events": {
-        "next_earnings": "2027-01-21",
-        "ex_dividend": "2026-06-05"
-      },
-      "metrics": {
-        "breakout_level": 1535.8,
-        "extension_pct": 3.5,
-        "volume_ratio": 4.69,
-        "breakout_grade": "Extended",
-        "clears_60d_close_high": true,
-        "rsi": 78.4,
-        "adx": 44.8,
-        "pct_of_52w_high": 99.7,
-        "rs_line_new_high": true,
-        "rs_excess_20d_pct": 11.22
-      },
-      "risks": [
-        "RSI 78 — short-term overbought.",
-        "Breakout graded Extended (RSI ≥ 75 or > 5% above level) — wait for a pullback."
-      ],
-      "rejected_reason": "breakout Extended (RSI ≥ 75 or > 5% above level) — wait for a pullback"
-    },
-    {
-      "symbol": "MOTILALOFS",
-      "sector": "Financial Services",
-      "as_of": "2026-12-18",
-      "close": 1316.7,
-      "setup_type": "Pre-Breakout",
-      "technical_score": 85.7,
-      "rs_percentile": 90.4,
-      "rs_excess_pct": 24.02,
-      "sector_score": 38.1,
-      "fundamental_score": 80.0,
-      "event_score": 100.0,
-      "confluence_score": 93.8,
-      "penalty": 0.0,
-      "final_score": 83.9,
-      "action": "WATCH",
-      "breakout_grade": "",
-      "live_status": "",
-      "follow_through": "Partial",
-      "loss_making": false,
-      "failed_breakout": false,
-      "confluence": {
-        "confluence_score": 93.8,
-        "conf_trend": 92.3,
-        "conf_momentum": 85.5,
-        "conf_overlap": 97.0,
-        "conf_volume": 94.4,
-        "indicators_computed": 403
-      },
-      "score_breakdown": {
-        "technical_pts": 29.1,
-        "relative_strength_pts": 15.4,
-        "fundamental_pts": 13.6,
-        "sector_pts": 3.2,
-        "event_pts": 8.5,
-        "confluence_pts": 14.1,
-        "weighted": 83.9,
-        "penalty": 0.0,
-        "final": 83.9
-      },
-      "fundamentals": {
-        "roe_pct": 18.935,
-        "debt_to_equity": 1.72269,
-        "revenue_growth_pct": 67.5,
-        "eps_growth_pct": 196.1,
-        "profit_margin_pct": 27.955999999999996,
-        "pe": 29.891033,
-        "market_cap_cr": 79468.0819712,
-        "trailing_eps": 44.05,
-        "loss_making": false
-      },
-      "events": {
-        "next_earnings": null,
-        "ex_dividend": "2026-01-30"
-      },
-      "metrics": {
-        "pivot": 1330.0,
-        "dist_to_pivot_pct": 1.01,
-        "base_depth_pct": 10.88,
-        "rsi": 67.3,
-        "adx": 45.7,
-        "pct_of_52w_high": 99.0,
-        "rs_line_new_high": true,
-        "rs_excess_20d_pct": 7.94
-      },
-      "risks": [],
-      "rejected_reason": "portfolio: max open positions (6) reached"
-    },
-    {
-      "symbol": "TIMETECHNO",
-      "sector": "Consumer Cyclical",
-      "as_of": "2026-12-18",
-      "close": 199.74,
-      "setup_type": "Pullback",
-      "technical_score": 95.7,
-      "rs_percentile": 75.9,
-      "rs_excess_pct": 4.29,
-      "sector_score": 42.9,
-      "fundamental_score": 100.0,
-      "event_score": 100.0,
-      "confluence_score": 61.7,
-      "penalty": 0.0,
-      "final_score": 83.8,
-      "action": "WATCH",
-      "breakout_grade": "",
-      "live_status": "",
-      "follow_through": "Partial",
-      "loss_making": false,
-      "failed_breakout": false,
-      "confluence": {
-        "confluence_score": 61.7,
-        "conf_trend": 46.2,
-        "conf_momentum": 45.5,
-        "conf_overlap": 77.3,
-        "conf_volume": 77.8,
-        "indicators_computed": 403
-      },
-      "score_breakdown": {
-        "technical_pts": 32.5,
-        "relative_strength_pts": 12.9,
-        "fundamental_pts": 17.0,
-        "sector_pts": 3.6,
-        "event_pts": 8.5,
-        "confluence_pts": 9.3,
-        "weighted": 83.8,
-        "penalty": 0.0,
-        "final": 83.8
-      },
-      "fundamentals": {
-        "roe_pct": 14.155999999999999,
-        "debt_to_equity": 0.15411,
-        "revenue_growth_pct": 32.0,
-        "eps_growth_pct": 16.5,
-        "profit_margin_pct": 7.5120000000000005,
-        "pe": 18.158182,
-        "market_cap_cr": 9859.8739968,
-        "trailing_eps": 11.0,
-        "loss_making": false
-      },
-      "events": {
-        "next_earnings": null,
-        "ex_dividend": "2026-09-15"
-      },
-      "metrics": {
-        "dist_from_ema20_pct": 0.84,
-        "rsi": 53.3,
-        "adx": 23.8,
-        "pct_of_52w_high": 91.4,
-        "rs_line_new_high": false,
-        "rs_excess_20d_pct": 3.25
-      },
-      "risks": [],
-      "rejected_reason": "portfolio: max open positions (6) reached"
-    },
-    {
-      "symbol": "GRAPHITE",
-      "sector": "Capital Goods",
-      "as_of": "2026-12-18",
-      "close": 868.35,
-      "setup_type": "Breakout",
-      "technical_score": 98.7,
-      "rs_percentile": 73.5,
-      "rs_excess_pct": -2.95,
-      "sector_score": 33.3,
-      "fundamental_score": 75.0,
-      "event_score": 100.0,
-      "confluence_score": 88.2,
-      "penalty": 0.0,
-      "final_score": 83.4,
-      "action": "WATCH",
-      "breakout_grade": "Fresh",
-      "live_status": "Held",
-      "follow_through": "Partial",
-      "loss_making": false,
-      "failed_breakout": false,
-      "confluence": {
-        "confluence_score": 88.2,
-        "conf_trend": 100.0,
-        "conf_momentum": 65.5,
-        "conf_overlap": 98.5,
-        "conf_volume": 88.9,
-        "indicators_computed": 403
-      },
-      "score_breakdown": {
-        "technical_pts": 33.6,
-        "relative_strength_pts": 12.5,
-        "fundamental_pts": 12.8,
-        "sector_pts": 2.8,
-        "event_pts": 8.5,
-        "confluence_pts": 13.2,
-        "weighted": 83.4,
-        "penalty": 0.0,
-        "final": 83.4
-      },
-      "fundamentals": {
-        "roe_pct": 3.8259998000000004,
-        "debt_to_equity": 0.045759999999999995,
-        "revenue_growth_pct": 13.3,
-        "eps_growth_pct": 25.1,
-        "profit_margin_pct": 7.432999999999999,
-        "pe": 72.97059,
-        "market_cap_cr": 16965.4403072,
-        "trailing_eps": 11.9,
-        "loss_making": false
-      },
-      "events": {
-        "next_earnings": null,
-        "ex_dividend": "2026-07-20"
-      },
-      "metrics": {
-        "breakout_level": 851.85,
-        "extension_pct": 1.94,
-        "volume_ratio": 10.24,
-        "breakout_grade": "Fresh",
-        "clears_60d_close_high": true,
-        "rsi": 66.6,
-        "adx": 17.3,
-        "pct_of_52w_high": 99.3,
-        "rs_line_new_high": false,
-        "rs_excess_20d_pct": 9.74
-      },
-      "risks": [
-        "Rich valuation: P/E 73 > 60 — less margin for error on bad news."
-      ],
-      "rejected_reason": "portfolio: max open positions (6) reached"
-    },
-    {
-      "symbol": "INDUSINDBK",
-      "sector": "Financial Services",
-      "as_of": "2026-12-18",
-      "close": 1015.45,
-      "setup_type": "Breakout",
-      "technical_score": 100.0,
-      "rs_percentile": 72.2,
-      "rs_excess_pct": -3.53,
-      "sector_score": 38.1,
-      "fundamental_score": 58.3,
-      "event_score": 100.0,
-      "confluence_score": 95.4,
-      "penalty": 0.0,
-      "final_score": 82.2,
-      "action": "WATCH",
-      "breakout_grade": "Unconfirmed",
-      "live_status": "Held",
-      "follow_through": "Strong",
-      "loss_making": false,
-      "failed_breakout": false,
-      "confluence": {
-        "confluence_score": 95.4,
-        "conf_trend": 92.3,
-        "conf_momentum": 90.9,
-        "conf_overlap": 98.5,
-        "conf_volume": 100.0,
-        "indicators_computed": 403
-      },
-      "score_breakdown": {
-        "technical_pts": 34.0,
-        "relative_strength_pts": 12.3,
-        "fundamental_pts": 9.9,
-        "sector_pts": 3.2,
-        "event_pts": 8.5,
-        "confluence_pts": 14.3,
-        "weighted": 82.2,
-        "penalty": 0.0,
-        "final": 82.2
-      },
-      "fundamentals": {
-        "roe_pct": 4.513,
-        "debt_to_equity": null,
-        "revenue_growth_pct": 63.1,
-        "eps_growth_pct": null,
-        "profit_margin_pct": 15.681999999999999,
-        "pe": 25.812151,
-        "market_cap_cr": 79118.2508032,
-        "trailing_eps": 39.34,
-        "loss_making": false
-      },
-      "events": {
-        "next_earnings": "2027-01-21",
-        "ex_dividend": "2026-06-25"
-      },
-      "metrics": {
-        "breakout_level": 1011.65,
-        "extension_pct": 0.38,
-        "volume_ratio": 2.47,
-        "breakout_grade": "Unconfirmed",
-        "clears_60d_close_high": true,
-        "rsi": 65.1,
-        "adx": 35.6,
-        "pct_of_52w_high": 94.2,
-        "rs_line_new_high": false,
-        "rs_excess_20d_pct": 9.1
-      },
-      "risks": [],
-      "rejected_reason": "portfolio: max open positions (6) reached"
-    },
-    {
       "symbol": "HDFCBANK",
       "sector": "Financial Services",
       "as_of": "2026-12-18",
@@ -2873,11 +2965,11 @@
       "rs_percentile": 82.8,
       "rs_excess_pct": 10.66,
       "sector_score": 38.1,
-      "fundamental_score": 68.8,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 77.6,
       "penalty": 0.0,
-      "final_score": 80.9,
+      "final_score": 77.7,
       "action": "WATCH",
       "breakout_grade": "",
       "live_status": "",
@@ -2895,28 +2987,28 @@
       "score_breakdown": {
         "technical_pts": 31.8,
         "relative_strength_pts": 14.1,
-        "fundamental_pts": 11.7,
+        "fundamental_pts": 8.5,
         "sector_pts": 3.2,
         "event_pts": 8.5,
         "confluence_pts": 11.6,
-        "weighted": 80.9,
+        "weighted": 77.7,
         "penalty": 0.0,
-        "final": 80.9
+        "final": 77.7
       },
       "fundamentals": {
-        "roe_pct": 11.004999999999999,
+        "roe_pct": null,
         "debt_to_equity": null,
-        "revenue_growth_pct": 80.80000000000001,
-        "eps_growth_pct": 21.3,
-        "profit_margin_pct": 26.532,
-        "pe": 19.157377,
-        "market_cap_cr": 1352791.9099904,
-        "trailing_eps": 45.75,
+        "revenue_growth_pct": null,
+        "eps_growth_pct": null,
+        "profit_margin_pct": null,
+        "pe": null,
+        "market_cap_cr": null,
+        "trailing_eps": null,
         "loss_making": false
       },
       "events": {
-        "next_earnings": "2027-01-16",
-        "ex_dividend": "2026-06-19"
+        "next_earnings": null,
+        "ex_dividend": null
       },
       "metrics": {
         "pivot": 886.3,
@@ -2932,151 +3024,137 @@
       "rejected_reason": "portfolio: max open positions (6) reached"
     },
     {
-      "symbol": "URBANCO",
-      "sector": "Consumer Services",
+      "symbol": "TPLPLASTEH",
+      "sector": "Unclassified",
       "as_of": "2026-12-18",
-      "close": 206.25,
-      "setup_type": "Breakout",
-      "technical_score": 100.0,
-      "rs_percentile": 90.6,
-      "rs_excess_pct": 14.52,
-      "sector_score": 81.0,
+      "close": 79.09,
+      "setup_type": "Pullback",
+      "technical_score": 95.7,
+      "rs_percentile": 85.1,
+      "rs_excess_pct": 11.56,
+      "sector_score": 42.9,
       "fundamental_score": 50.0,
       "event_score": 100.0,
-      "confluence_score": 94.7,
-      "penalty": -8.0,
-      "final_score": 79.5,
+      "confluence_score": 60.8,
+      "penalty": 0.0,
+      "final_score": 76.8,
       "action": "WATCH",
-      "breakout_grade": "Unconfirmed",
-      "live_status": "Held",
-      "follow_through": "Strong",
-      "loss_making": true,
+      "breakout_grade": "",
+      "live_status": "",
+      "follow_through": "Partial",
+      "loss_making": false,
       "failed_breakout": false,
       "confluence": {
-        "confluence_score": 94.7,
-        "conf_trend": 100.0,
-        "conf_momentum": 87.3,
-        "conf_overlap": 97.0,
-        "conf_volume": 94.4,
+        "confluence_score": 60.8,
+        "conf_trend": 69.2,
+        "conf_momentum": 54.5,
+        "conf_overlap": 53.0,
+        "conf_volume": 66.7,
         "indicators_computed": 403
       },
       "score_breakdown": {
-        "technical_pts": 34.0,
-        "relative_strength_pts": 15.4,
+        "technical_pts": 32.5,
+        "relative_strength_pts": 14.5,
         "fundamental_pts": 8.5,
-        "sector_pts": 6.9,
+        "sector_pts": 3.6,
         "event_pts": 8.5,
-        "confluence_pts": 14.2,
-        "weighted": 87.5,
-        "penalty": -8.0,
-        "final": 79.5
+        "confluence_pts": 9.1,
+        "weighted": 76.8,
+        "penalty": 0.0,
+        "final": 76.8
       },
       "fundamentals": {
-        "roe_pct": -21.532999999999998,
-        "debt_to_equity": 0.07150000000000001,
-        "revenue_growth_pct": 41.4,
+        "roe_pct": null,
+        "debt_to_equity": null,
+        "revenue_growth_pct": null,
         "eps_growth_pct": null,
-        "profit_margin_pct": -24.349001,
+        "profit_margin_pct": null,
         "pe": null,
-        "market_cap_cr": 33887.8758912,
-        "trailing_eps": -3.04,
-        "loss_making": true
+        "market_cap_cr": null,
+        "trailing_eps": null,
+        "loss_making": false
       },
       "events": {
         "next_earnings": null,
         "ex_dividend": null
       },
       "metrics": {
-        "breakout_level": 201.09,
-        "extension_pct": 2.57,
-        "volume_ratio": 2.43,
-        "breakout_grade": "Unconfirmed",
-        "clears_60d_close_high": true,
-        "rsi": 70.6,
-        "adx": 33.7,
-        "pct_of_52w_high": 99.3,
-        "rs_line_new_high": true,
-        "rs_excess_20d_pct": 16.31
+        "dist_from_ema20_pct": 0.62,
+        "rsi": 52.8,
+        "adx": 33.2,
+        "pct_of_52w_high": 83.0,
+        "rs_line_new_high": false,
+        "rs_excess_20d_pct": 7.53
       },
       "risks": [
-        "RSI 71 — short-term overbought.",
-        "High volatility (ATR 4.1% of price).",
-        "Loss-making company (negative margin/EPS) — score penalised."
+        "High volatility (ATR 6.4% of price)."
       ],
-      "rejected_reason": "portfolio: max open positions (6) reached"
+      "rejected_reason": "setup: stop 9.0% wider than max 8.0%"
     },
     {
-      "symbol": "ATHERENERG",
-      "sector": "Automobile and Auto Components",
+      "symbol": "TIMETECHNO",
+      "sector": "Unclassified",
       "as_of": "2026-12-18",
-      "close": 2200.1,
-      "setup_type": "Breakout",
-      "technical_score": 93.5,
-      "rs_percentile": 94.4,
-      "rs_excess_pct": 29.54,
-      "sector_score": 85.7,
+      "close": 199.74,
+      "setup_type": "Pullback",
+      "technical_score": 95.7,
+      "rs_percentile": 75.9,
+      "rs_excess_pct": 4.29,
+      "sector_score": 42.9,
       "fundamental_score": 50.0,
       "event_score": 100.0,
-      "confluence_score": 96.8,
-      "penalty": -8.0,
-      "final_score": 78.6,
+      "confluence_score": 61.7,
+      "penalty": 0.0,
+      "final_score": 75.3,
       "action": "WATCH",
-      "breakout_grade": "Unconfirmed",
-      "live_status": "Held",
-      "follow_through": "Strong",
-      "loss_making": true,
+      "breakout_grade": "",
+      "live_status": "",
+      "follow_through": "Partial",
+      "loss_making": false,
       "failed_breakout": false,
       "confluence": {
-        "confluence_score": 96.8,
-        "conf_trend": 92.3,
-        "conf_momentum": 96.4,
-        "conf_overlap": 98.5,
-        "conf_volume": 100.0,
+        "confluence_score": 61.7,
+        "conf_trend": 46.2,
+        "conf_momentum": 45.5,
+        "conf_overlap": 77.3,
+        "conf_volume": 77.8,
         "indicators_computed": 403
       },
       "score_breakdown": {
-        "technical_pts": 31.8,
-        "relative_strength_pts": 16.0,
+        "technical_pts": 32.5,
+        "relative_strength_pts": 12.9,
         "fundamental_pts": 8.5,
-        "sector_pts": 7.3,
+        "sector_pts": 3.6,
         "event_pts": 8.5,
-        "confluence_pts": 14.5,
-        "weighted": 86.6,
-        "penalty": -8.0,
-        "final": 78.6
+        "confluence_pts": 9.3,
+        "weighted": 75.3,
+        "penalty": 0.0,
+        "final": 75.3
       },
       "fundamentals": {
-        "roe_pct": -6.6989996,
-        "debt_to_equity": 0.22454999999999997,
-        "revenue_growth_pct": 62.9,
+        "roe_pct": null,
+        "debt_to_equity": null,
+        "revenue_growth_pct": null,
         "eps_growth_pct": null,
-        "profit_margin_pct": -4.8800003,
+        "profit_margin_pct": null,
         "pe": null,
-        "market_cap_cr": 87425.9873792,
-        "trailing_eps": -6.12,
-        "loss_making": true
+        "market_cap_cr": null,
+        "trailing_eps": null,
+        "loss_making": false
       },
       "events": {
         "next_earnings": null,
         "ex_dividend": null
       },
       "metrics": {
-        "breakout_level": 2175.0,
-        "extension_pct": 1.15,
-        "volume_ratio": 1.81,
-        "breakout_grade": "Unconfirmed",
-        "clears_60d_close_high": true,
-        "rsi": 73.5,
-        "adx": 38.6,
-        "pct_of_52w_high": 97.6,
-        "rs_line_new_high": true,
-        "rs_excess_20d_pct": 13.46
+        "dist_from_ema20_pct": 0.84,
+        "rsi": 53.3,
+        "adx": 23.8,
+        "pct_of_52w_high": 91.4,
+        "rs_line_new_high": false,
+        "rs_excess_20d_pct": 3.25
       },
-      "risks": [
-        "RSI 74 — short-term overbought.",
-        "Breakout volume is adequate but not exceptional (< 2× average).",
-        "Loss-making company (negative margin/EPS) — score penalised."
-      ],
+      "risks": [],
       "rejected_reason": "portfolio: max open positions (6) reached"
     },
     {
@@ -3089,11 +3167,11 @@
       "rs_percentile": 77.4,
       "rs_excess_pct": 9.61,
       "sector_score": 38.1,
-      "fundamental_score": 100.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 26.5,
       "penalty": 0.0,
-      "final_score": 77.7,
+      "final_score": 69.2,
       "action": "WATCH",
       "breakout_grade": "",
       "live_status": "",
@@ -3111,28 +3189,28 @@
       "score_breakdown": {
         "technical_pts": 31.8,
         "relative_strength_pts": 13.2,
-        "fundamental_pts": 17.0,
+        "fundamental_pts": 8.5,
         "sector_pts": 3.2,
         "event_pts": 8.5,
         "confluence_pts": 4.0,
-        "weighted": 77.7,
+        "weighted": 69.2,
         "penalty": 0.0,
-        "final": 77.7
+        "final": 69.2
       },
       "fundamentals": {
-        "roe_pct": 16.49,
+        "roe_pct": null,
         "debt_to_equity": null,
-        "revenue_growth_pct": 15.8,
-        "eps_growth_pct": 22.1,
-        "profit_margin_pct": 27.844997999999997,
-        "pe": 20.09456,
-        "market_cap_cr": 1176042.2617088,
-        "trailing_eps": 81.43,
+        "revenue_growth_pct": null,
+        "eps_growth_pct": null,
+        "profit_margin_pct": null,
+        "pe": null,
+        "market_cap_cr": null,
+        "trailing_eps": null,
         "loss_making": false
       },
       "events": {
-        "next_earnings": "2027-01-14",
-        "ex_dividend": "2026-08-03"
+        "next_earnings": null,
+        "ex_dividend": null
       },
       "metrics": {
         "pivot": 1685.1,
@@ -3151,19 +3229,19 @@
     },
     {
       "symbol": "APLLTD",
-      "sector": "Healthcare",
+      "sector": "Unclassified",
       "as_of": "2026-12-18",
       "close": 1121.0,
       "setup_type": "Pre-Breakout",
       "technical_score": 90.0,
       "rs_percentile": 89.3,
       "rs_excess_pct": 25.01,
-      "sector_score": 100.0,
-      "fundamental_score": 100.0,
+      "sector_score": 42.9,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 84.7,
       "penalty": -15.0,
-      "final_score": 77.5,
+      "final_score": 64.1,
       "action": "WATCH",
       "breakout_grade": "Prior BO failed",
       "live_status": "",
@@ -3181,28 +3259,28 @@
       "score_breakdown": {
         "technical_pts": 30.6,
         "relative_strength_pts": 15.2,
-        "fundamental_pts": 17.0,
-        "sector_pts": 8.5,
+        "fundamental_pts": 8.5,
+        "sector_pts": 3.6,
         "event_pts": 8.5,
         "confluence_pts": 12.7,
-        "weighted": 92.5,
+        "weighted": 79.1,
         "penalty": -15.0,
-        "final": 77.5
+        "final": 64.1
       },
       "fundamentals": {
-        "roe_pct": 14.924999999999999,
-        "debt_to_equity": 0.26058,
-        "revenue_growth_pct": 36.3,
-        "eps_growth_pct": 81.39999999999999,
-        "profit_margin_pct": 9.955,
-        "pe": 26.112276,
-        "market_cap_cr": 22034.7252736,
-        "trailing_eps": 42.93,
+        "roe_pct": null,
+        "debt_to_equity": null,
+        "revenue_growth_pct": null,
+        "eps_growth_pct": null,
+        "profit_margin_pct": null,
+        "pe": null,
+        "market_cap_cr": null,
+        "trailing_eps": null,
         "loss_making": false
       },
       "events": {
         "next_earnings": null,
-        "ex_dividend": "2026-07-29"
+        "ex_dividend": null
       },
       "metrics": {
         "pivot": 1132.8,
@@ -3218,74 +3296,6 @@
         "A breakout in the last 5 sessions failed (closed back below its level)."
       ],
       "rejected_reason": "portfolio: max open positions (6) reached"
-    },
-    {
-      "symbol": "TPLPLASTEH",
-      "sector": "Consumer Cyclical",
-      "as_of": "2026-12-18",
-      "close": 79.09,
-      "setup_type": "Pullback",
-      "technical_score": 95.7,
-      "rs_percentile": 85.1,
-      "rs_excess_pct": 11.56,
-      "sector_score": 42.9,
-      "fundamental_score": 40.0,
-      "event_score": 100.0,
-      "confluence_score": 60.8,
-      "penalty": 0.0,
-      "final_score": 75.1,
-      "action": "WATCH",
-      "breakout_grade": "",
-      "live_status": "",
-      "follow_through": "Partial",
-      "loss_making": false,
-      "failed_breakout": false,
-      "confluence": {
-        "confluence_score": 60.8,
-        "conf_trend": 69.2,
-        "conf_momentum": 54.5,
-        "conf_overlap": 53.0,
-        "conf_volume": 66.7,
-        "indicators_computed": 403
-      },
-      "score_breakdown": {
-        "technical_pts": 32.5,
-        "relative_strength_pts": 14.5,
-        "fundamental_pts": 6.8,
-        "sector_pts": 3.6,
-        "event_pts": 8.5,
-        "confluence_pts": 9.1,
-        "weighted": 75.1,
-        "penalty": 0.0,
-        "final": 75.1
-      },
-      "fundamentals": {
-        "roe_pct": 19.43,
-        "debt_to_equity": 0.21523,
-        "revenue_growth_pct": 39.900000000000006,
-        "eps_growth_pct": 21.6,
-        "profit_margin_pct": 6.340999999999999,
-        "pe": 17.6147,
-        "market_cap_cr": 616.925696,
-        "trailing_eps": 4.49,
-        "loss_making": false
-      },
-      "events": {
-        "next_earnings": null,
-        "ex_dividend": "2026-09-15"
-      },
-      "metrics": {
-        "dist_from_ema20_pct": 0.62,
-        "rsi": 52.8,
-        "adx": 33.2,
-        "pct_of_52w_high": 83.0,
-        "rs_line_new_high": false,
-        "rs_excess_20d_pct": 7.53
-      },
-      "risks": [
-        "High volatility (ATR 6.4% of price)."
-      ],
-      "rejected_reason": "setup: stop 9.0% wider than max 8.0%"
     }
   ],
   "sectors": [
@@ -3532,15 +3542,15 @@
       "pre_breakout_score": 0.0,
       "pullback_score": 60.0,
       "pct_of_52w_high": 98.9,
-      "status": "portfolio: max open positions (6) reached",
+      "status": "SETUP",
       "rs_percentile": 91.2,
       "sector_score": 71.4,
-      "fundamental_score": 65.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 95.6,
       "penalty": 0.0,
-      "final_score": 89.5,
-      "action": "WATCH"
+      "final_score": 86.9,
+      "action": "BUY NOW"
     },
     {
       "symbol": "URBANCO",
@@ -3573,15 +3583,15 @@
       "pre_breakout_score": 0.0,
       "pullback_score": 60.0,
       "pct_of_52w_high": 99.3,
-      "status": "portfolio: max open positions (6) reached",
+      "status": "SETUP",
       "rs_percentile": 90.6,
       "sector_score": 81.0,
       "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 94.7,
-      "penalty": -8.0,
-      "final_score": 79.5,
-      "action": "WATCH"
+      "penalty": 0.0,
+      "final_score": 87.5,
+      "action": "BUY NOW"
     },
     {
       "symbol": "SHAILY",
@@ -3617,11 +3627,11 @@
       "status": "portfolio: max open positions (6) reached",
       "rs_percentile": 89.8,
       "sector_score": 42.9,
-      "fundamental_score": 90.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 90.1,
       "penalty": 0.0,
-      "final_score": 90.2,
+      "final_score": 83.4,
       "action": "WATCH"
     },
     {
@@ -3658,11 +3668,11 @@
       "status": "SETUP",
       "rs_percentile": 81.2,
       "sector_score": 81.0,
-      "fundamental_score": 80.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 97.2,
       "penalty": 0.0,
-      "final_score": 91.4,
+      "final_score": 86.3,
       "action": "BUY NOW"
     },
     {
@@ -3699,11 +3709,11 @@
       "status": "SETUP",
       "rs_percentile": 78.2,
       "sector_score": 100.0,
-      "fundamental_score": 100.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 94.5,
       "penalty": 0.0,
-      "final_score": 95.5,
+      "final_score": 87.0,
       "action": "BUY NOW"
     },
     {
@@ -3740,11 +3750,11 @@
       "status": "SETUP",
       "rs_percentile": 76.2,
       "sector_score": 100.0,
-      "fundamental_score": 100.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 96.2,
       "penalty": 0.0,
-      "final_score": 95.4,
+      "final_score": 86.9,
       "action": "BUY NOW"
     },
     {
@@ -3781,11 +3791,11 @@
       "status": "portfolio: max open positions (6) reached",
       "rs_percentile": 75.2,
       "sector_score": 52.4,
-      "fundamental_score": 85.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 94.2,
       "penalty": 0.0,
-      "final_score": 88.3,
+      "final_score": 82.4,
       "action": "WATCH"
     },
     {
@@ -3819,15 +3829,15 @@
       "pre_breakout_score": 100.0,
       "pullback_score": 60.0,
       "pct_of_52w_high": 94.6,
-      "status": "SETUP",
+      "status": "portfolio: max open positions (6) reached",
       "rs_percentile": 75.2,
       "sector_score": 95.2,
-      "fundamental_score": 100.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 84.0,
       "penalty": 0.0,
-      "final_score": 93.0,
-      "action": "BUY NOW"
+      "final_score": 84.5,
+      "action": "WATCH"
     },
     {
       "symbol": "INDUSINDBK",
@@ -3863,11 +3873,11 @@
       "status": "portfolio: max open positions (6) reached",
       "rs_percentile": 72.2,
       "sector_score": 38.1,
-      "fundamental_score": 58.3,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 95.4,
       "penalty": 0.0,
-      "final_score": 82.2,
+      "final_score": 80.8,
       "action": "WATCH"
     },
     {
@@ -3945,11 +3955,11 @@
       "status": "portfolio: max open positions (6) reached",
       "rs_percentile": 73.5,
       "sector_score": 33.3,
-      "fundamental_score": 75.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 88.2,
       "penalty": 0.0,
-      "final_score": 83.4,
+      "final_score": 79.1,
       "action": "WATCH"
     },
     {
@@ -3986,11 +3996,11 @@
       "status": "portfolio: max open positions (6) reached",
       "rs_percentile": 92.9,
       "sector_score": 38.1,
-      "fundamental_score": 100.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 91.8,
       "penalty": 0.0,
-      "final_score": 90.8,
+      "final_score": 82.3,
       "action": "WATCH"
     },
     {
@@ -4024,15 +4034,15 @@
       "pre_breakout_score": 0.0,
       "pullback_score": 60.0,
       "pct_of_52w_high": 99.6,
-      "status": "SETUP",
+      "status": "portfolio: max open positions (6) reached",
       "rs_percentile": 90.5,
       "sector_score": 38.1,
-      "fundamental_score": 100.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 95.3,
       "penalty": 0.0,
-      "final_score": 91.0,
-      "action": "BUY NOW"
+      "final_score": 82.5,
+      "action": "WATCH"
     },
     {
       "symbol": "SHREEJISPG",
@@ -4068,11 +4078,11 @@
       "status": "portfolio: max open positions (6) reached",
       "rs_percentile": 89.2,
       "sector_score": 42.9,
-      "fundamental_score": 70.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 82.2,
       "penalty": 0.0,
-      "final_score": 84.1,
+      "final_score": 80.7,
       "action": "WATCH"
     },
     {
@@ -4109,11 +4119,11 @@
       "status": "portfolio: max open positions (6) reached",
       "rs_percentile": 87.2,
       "sector_score": 76.2,
-      "fundamental_score": 100.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 54.1,
       "penalty": 0.0,
-      "final_score": 87.5,
+      "final_score": 79.0,
       "action": "WATCH"
     },
     {
@@ -4150,11 +4160,11 @@
       "status": "setup: stop 9.0% wider than max 8.0%",
       "rs_percentile": 85.1,
       "sector_score": 42.9,
-      "fundamental_score": 40.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 60.8,
       "penalty": 0.0,
-      "final_score": 75.1,
+      "final_score": 76.8,
       "action": "WATCH"
     },
     {
@@ -4188,15 +4198,15 @@
       "pre_breakout_score": 0.0,
       "pullback_score": 60.0,
       "pct_of_52w_high": 98.5,
-      "status": "SETUP",
+      "status": "portfolio: max open positions (6) reached",
       "rs_percentile": 84.5,
       "sector_score": 66.7,
-      "fundamental_score": 100.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 93.2,
       "penalty": 0.0,
-      "final_score": 92.1,
-      "action": "BUY NOW"
+      "final_score": 83.6,
+      "action": "WATCH"
     },
     {
       "symbol": "AUROPHARMA",
@@ -4232,11 +4242,11 @@
       "status": "portfolio: max open positions (6) reached",
       "rs_percentile": 80.2,
       "sector_score": 100.0,
-      "fundamental_score": 75.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 90.4,
       "penalty": 0.0,
-      "final_score": 89.5,
+      "final_score": 85.2,
       "action": "WATCH"
     },
     {
@@ -4273,11 +4283,11 @@
       "status": "portfolio: max open positions (6) reached",
       "rs_percentile": 75.9,
       "sector_score": 42.9,
-      "fundamental_score": 100.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 61.7,
       "penalty": 0.0,
-      "final_score": 83.8,
+      "final_score": 75.3,
       "action": "WATCH"
     },
     {
@@ -4721,15 +4731,15 @@
       "pre_breakout_score": 0.0,
       "pullback_score": 60.0,
       "pct_of_52w_high": 97.6,
-      "status": "portfolio: max open positions (6) reached",
+      "status": "SETUP",
       "rs_percentile": 94.4,
       "sector_score": 85.7,
       "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 96.8,
-      "penalty": -8.0,
-      "final_score": 78.6,
-      "action": "WATCH"
+      "penalty": 0.0,
+      "final_score": 86.6,
+      "action": "BUY NOW"
     },
     {
       "symbol": "AKUMS",
@@ -4765,11 +4775,11 @@
       "status": "portfolio: max open positions (6) reached",
       "rs_percentile": 89.2,
       "sector_score": 42.9,
-      "fundamental_score": 75.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 92.4,
       "penalty": 0.0,
-      "final_score": 90.6,
+      "final_score": 81.5,
       "action": "WATCH"
     },
     {
@@ -4806,11 +4816,11 @@
       "status": "breakout Extended (RSI ≥ 75 or > 5% above level) — wait for a pullback",
       "rs_percentile": 84.0,
       "sector_score": 100.0,
-      "fundamental_score": 80.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 97.2,
       "penalty": 0.0,
-      "final_score": 91.2,
+      "final_score": 86.2,
       "action": "WATCH"
     },
     {
@@ -4847,11 +4857,11 @@
       "status": "breakout Extended (RSI ≥ 75 or > 5% above level) — wait for a pullback",
       "rs_percentile": 82.9,
       "sector_score": 100.0,
-      "fundamental_score": 40.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 95.4,
       "penalty": 0.0,
-      "final_score": 84.0,
+      "final_score": 85.7,
       "action": "WATCH"
     },
     {
@@ -4888,11 +4898,11 @@
       "status": "portfolio: max open positions (6) reached",
       "rs_percentile": 82.8,
       "sector_score": 38.1,
-      "fundamental_score": 68.8,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 77.6,
       "penalty": 0.0,
-      "final_score": 80.9,
+      "final_score": 77.7,
       "action": "WATCH"
     },
     {
@@ -4929,11 +4939,11 @@
       "status": "breakout Extended (RSI ≥ 75 or > 5% above level) — wait for a pullback",
       "rs_percentile": 81.1,
       "sector_score": 42.9,
-      "fundamental_score": 43.8,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 95.4,
       "penalty": 0.0,
-      "final_score": 84.3,
+      "final_score": 80.5,
       "action": "WATCH"
     },
     {
@@ -4970,11 +4980,11 @@
       "status": "portfolio: max open positions (6) reached",
       "rs_percentile": 77.4,
       "sector_score": 38.1,
-      "fundamental_score": 100.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 26.5,
       "penalty": 0.0,
-      "final_score": 77.7,
+      "final_score": 69.2,
       "action": "WATCH"
     },
     {
@@ -5011,11 +5021,11 @@
       "status": "portfolio: max open positions (6) reached",
       "rs_percentile": 82.3,
       "sector_score": 76.2,
-      "fundamental_score": 80.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 81.8,
       "penalty": 0.0,
-      "final_score": 85.9,
+      "final_score": 80.8,
       "action": "WATCH"
     },
     {
@@ -5462,11 +5472,11 @@
       "status": "portfolio: max open positions (6) reached",
       "rs_percentile": 89.3,
       "sector_score": 42.9,
-      "fundamental_score": 100.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 84.7,
       "penalty": -15.0,
-      "final_score": 77.5,
+      "final_score": 64.1,
       "action": "WATCH"
     },
     {
@@ -5626,11 +5636,11 @@
       "status": "portfolio: max open positions (6) reached",
       "rs_percentile": 86.2,
       "sector_score": 33.3,
-      "fundamental_score": 100.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 91.5,
       "penalty": 0.0,
-      "final_score": 87.0,
+      "final_score": 78.5,
       "action": "WATCH"
     },
     {
@@ -5872,11 +5882,11 @@
       "status": "portfolio: max open positions (6) reached",
       "rs_percentile": 90.4,
       "sector_score": 38.1,
-      "fundamental_score": 80.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 93.8,
       "penalty": 0.0,
-      "final_score": 83.9,
+      "final_score": 78.8,
       "action": "WATCH"
     },
     {
@@ -5910,14 +5920,14 @@
       "pre_breakout_score": 80.0,
       "pullback_score": 60.0,
       "pct_of_52w_high": 98.9,
-      "status": "portfolio: sector cap (2) for Healthcare",
+      "status": "portfolio: max open positions (6) reached",
       "rs_percentile": 87.2,
       "sector_score": 100.0,
-      "fundamental_score": 100.0,
+      "fundamental_score": 50.0,
       "event_score": 100.0,
       "confluence_score": 89.1,
       "penalty": 0.0,
-      "final_score": 91.3,
+      "final_score": 82.8,
       "action": "WATCH"
     },
     {
@@ -44880,10 +44890,10 @@
       "symbol": "ACEVECTOR",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:1<220"
+        "insufficient_history:52<220"
       ],
       "last_date": "2026-12-18",
-      "bars": 1
+      "bars": 52
     },
     {
       "symbol": "ACGL",
@@ -45043,10 +45053,10 @@
       "symbol": "AONESTEELS",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:1<220"
+        "insufficient_history:53<220"
       ],
       "last_date": "2026-12-18",
-      "bars": 1
+      "bars": 53
     },
     {
       "symbol": "APOORVA",
@@ -45252,10 +45262,10 @@
       "symbol": "BCSSL",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:1<220"
+        "insufficient_history:30<220"
       ],
       "last_date": "2026-12-18",
-      "bars": 1
+      "bars": 30
     },
     {
       "symbol": "BEEKAY",
@@ -45388,10 +45398,10 @@
       "symbol": "BONFIG",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:1<220"
+        "insufficient_history:39<220"
       ],
       "last_date": "2026-12-18",
-      "bars": 1
+      "bars": 39
     },
     {
       "symbol": "BONLON",
@@ -45731,10 +45741,10 @@
       "symbol": "ELEVATE",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:1<220"
+        "insufficient_history:54<220"
       ],
       "last_date": "2026-12-18",
-      "bars": 1
+      "bars": 54
     },
     {
       "symbol": "ELITECON",
@@ -45867,10 +45877,10 @@
       "symbol": "FUSIONCX",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:1<220"
+        "insufficient_history:40<220"
       ],
       "last_date": "2026-12-18",
-      "bars": 1
+      "bars": 40
     },
     {
       "symbol": "GAJA",
@@ -45921,10 +45931,10 @@
       "symbol": "GERMAN",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:1<220"
+        "insufficient_history:52<220"
       ],
       "last_date": "2026-12-18",
-      "bars": 1
+      "bars": 52
     },
     {
       "symbol": "GKB",
@@ -47000,10 +47010,10 @@
       "symbol": "NITYAS",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:1<220"
+        "insufficient_history:49<220"
       ],
       "last_date": "2026-12-18",
-      "bars": 1
+      "bars": 49
     },
     {
       "symbol": "NTCIND",
@@ -47054,10 +47064,10 @@
       "symbol": "ORIENTCABL",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:1<220"
+        "insufficient_history:52<220"
       ],
       "last_date": "2026-12-18",
-      "bars": 1
+      "bars": 52
     },
     {
       "symbol": "ORIRAIL",
@@ -47489,10 +47499,10 @@
       "symbol": "SFCTECH",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:1<220"
+        "insufficient_history:32<220"
       ],
       "last_date": "2026-12-18",
-      "bars": 1
+      "bars": 32
     },
     {
       "symbol": "SGRL",
@@ -47706,10 +47716,10 @@
       "symbol": "SMT",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:1<220"
+        "insufficient_history:39<220"
       ],
       "last_date": "2026-12-18",
-      "bars": 1
+      "bars": 39
     },
     {
       "symbol": "SONAL",
@@ -47760,10 +47770,10 @@
       "symbol": "SSRETAIL",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:1<220"
+        "insufficient_history:59<220"
       ],
       "last_date": "2026-12-18",
-      "bars": 1
+      "bars": 59
     },
     {
       "symbol": "STEAMHOUSE",
@@ -47868,10 +47878,10 @@
       "symbol": "SWASTIKAIN",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:1<220"
+        "insufficient_history:54<220"
       ],
       "last_date": "2026-12-18",
-      "bars": 1
+      "bars": 54
     },
     {
       "symbol": "SWISSMLTRY",
@@ -48014,10 +48024,10 @@
       "symbol": "TONBO",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:1<220"
+        "insufficient_history:39<220"
       ],
       "last_date": "2026-12-18",
-      "bars": 1
+      "bars": 39
     },
     {
       "symbol": "TOYAMSL",
@@ -48086,10 +48096,10 @@
       "symbol": "TRIVENIPT",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:1<220"
+        "insufficient_history:47<220"
       ],
       "last_date": "2026-12-18",
-      "bars": 1
+      "bars": 47
     },
     {
       "symbol": "TURTLEMINT",
@@ -48295,10 +48305,10 @@
       "symbol": "VNL",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:1<220"
+        "insufficient_history:49<220"
       ],
       "last_date": "2026-12-18",
-      "bars": 1
+      "bars": 49
     },
     {
       "symbol": "VOEPL",
@@ -48386,10 +48396,10 @@
       "symbol": "ZETWERK",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:1<220"
+        "insufficient_history:39<220"
       ],
       "last_date": "2026-12-18",
-      "bars": 1
+      "bars": 39
     },
     {
       "symbol": "ZFSTEERING",
