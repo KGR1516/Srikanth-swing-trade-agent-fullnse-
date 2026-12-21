@@ -1,15 +1,16 @@
 {
   "as_of": "2026-12-21",
-  "generated_at": "2026-12-21 17:43 IST",
-  "session": "morning",
-  "session_label": "Morning run 17:43 IST — setups from the 2026-12-21 close, with live status today",
+  "generated_at": "2026-12-21 23:47 IST",
+  "session": "afternoon",
+  "session_label": "Afternoon run 23:46 IST — PROVISIONAL: today's candle is not final until 15:30",
   "capital": 500000.0,
   "universe_size": 2458,
   "universe_name": "Full NSE",
   "data_sources": [
     "Yahoo Finance (adjusted daily OHLCV, fundamentals, calendar)",
+    "prefetched history + live refresh of 1129 liquid stocks at 23:46:51 IST",
     "NSE bhavcopy 2026-12-21 (close cross-check)",
-    "1049 clearly illiquid stocks skipped before indicators",
+    "1050 clearly illiquid stocks skipped before indicators",
     "pandas-ta-classic indicator confluence"
   ],
   "market_regime": {
@@ -81,8 +82,8 @@
         "conf_volume": 94.4,
         "indicators_computed": 403
       },
-      "today_status": "Not triggered — needs ≥ 1,146.00 (now 1,136.50)",
-      "today_last": 1136.5,
+      "today_status": "",
+      "today_last": null,
       "status": "RESEARCH SETUP",
       "evidence": [
         {
@@ -339,8 +340,8 @@
         "conf_volume": 83.3,
         "indicators_computed": 403
       },
-      "today_status": "Not triggered — needs ≥ 1,982.50 (now 1,939.20)",
-      "today_last": 1939.199951171875,
+      "today_status": "",
+      "today_last": null,
       "status": "RESEARCH SETUP",
       "evidence": [
         {
@@ -595,8 +596,8 @@
         "conf_volume": 83.3,
         "indicators_computed": 403
       },
-      "today_status": "Not triggered — needs ≥ 279.50 (now 270.60)",
-      "today_last": 270.6000061035156,
+      "today_status": "",
+      "today_last": null,
       "status": "RESEARCH SETUP",
       "evidence": [
         {
@@ -851,8 +852,8 @@
         "conf_volume": 88.9,
         "indicators_computed": 403
       },
-      "today_status": "Not triggered — needs ≥ 726.35 (now 715.35)",
-      "today_last": 715.3499755859375,
+      "today_status": "",
+      "today_last": null,
       "status": "RESEARCH SETUP",
       "evidence": [
         {
@@ -1107,8 +1108,8 @@
         "conf_volume": 100.0,
         "indicators_computed": 403
       },
-      "today_status": "Not triggered — needs ≥ 673.40 (now 662.80)",
-      "today_last": 662.7999877929688,
+      "today_status": "",
+      "today_last": null,
       "status": "RESEARCH SETUP",
       "evidence": [
         {
@@ -1372,8 +1373,8 @@
         "conf_volume": 88.9,
         "indicators_computed": 403
       },
-      "today_status": "Not triggered — needs ≥ 303.55 (now 299.00)",
-      "today_last": 299.0,
+      "today_status": "",
+      "today_last": null,
       "status": "RESEARCH SETUP",
       "evidence": [
         {
@@ -44823,10 +44824,10 @@
       "symbol": "ACEVECTOR",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:53<220"
+        "insufficient_history:1<220"
       ],
       "last_date": "2026-12-21",
-      "bars": 53
+      "bars": 1
     },
     {
       "symbol": "ACGL",
@@ -44986,10 +44987,10 @@
       "symbol": "AONESTEELS",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:54<220"
+        "insufficient_history:1<220"
       ],
       "last_date": "2026-12-21",
-      "bars": 54
+      "bars": 1
     },
     {
       "symbol": "APOORVA",
@@ -45196,10 +45197,10 @@
       "symbol": "BCSSL",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:31<220"
+        "insufficient_history:1<220"
       ],
       "last_date": "2026-12-21",
-      "bars": 31
+      "bars": 1
     },
     {
       "symbol": "BEEKAY",
@@ -45332,10 +45333,10 @@
       "symbol": "BONFIG",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:40<220"
+        "insufficient_history:1<220"
       ],
       "last_date": "2026-12-21",
-      "bars": 40
+      "bars": 1
     },
     {
       "symbol": "BONLON",
@@ -45693,10 +45694,10 @@
       "symbol": "ELEVATE",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:55<220"
+        "insufficient_history:1<220"
       ],
       "last_date": "2026-12-21",
-      "bars": 55
+      "bars": 1
     },
     {
       "symbol": "ELITECON",
@@ -45829,10 +45830,10 @@
       "symbol": "FUSIONCX",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:41<220"
+        "insufficient_history:1<220"
       ],
       "last_date": "2026-12-21",
-      "bars": 41
+      "bars": 1
     },
     {
       "symbol": "GAJA",
@@ -45883,10 +45884,10 @@
       "symbol": "GERMAN",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:53<220"
+        "insufficient_history:1<220"
       ],
       "last_date": "2026-12-21",
-      "bars": 53
+      "bars": 1
     },
     {
       "symbol": "GKB",
@@ -46496,15 +46497,6 @@
       "bars": 85
     },
     {
-      "symbol": "KRISHNAGVK",
-      "status": "FAIL",
-      "issues": [
-        "insufficient_history:10<220"
-      ],
-      "last_date": "2026-12-21",
-      "bars": 10
-    },
-    {
       "symbol": "KSE",
       "status": "FAIL",
       "issues": [
@@ -46997,10 +46989,10 @@
       "symbol": "NITYAS",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:50<220"
+        "insufficient_history:1<220"
       ],
       "last_date": "2026-12-21",
-      "bars": 50
+      "bars": 1
     },
     {
       "symbol": "NTCIND",
@@ -47051,10 +47043,10 @@
       "symbol": "ORIENTCABL",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:53<220"
+        "insufficient_history:1<220"
       ],
       "last_date": "2026-12-21",
-      "bars": 53
+      "bars": 1
     },
     {
       "symbol": "ORIRAIL",
@@ -47486,10 +47478,10 @@
       "symbol": "SFCTECH",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:33<220"
+        "insufficient_history:1<220"
       ],
       "last_date": "2026-12-21",
-      "bars": 33
+      "bars": 1
     },
     {
       "symbol": "SGRL",
@@ -47703,10 +47695,10 @@
       "symbol": "SMT",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:40<220"
+        "insufficient_history:1<220"
       ],
       "last_date": "2026-12-21",
-      "bars": 40
+      "bars": 1
     },
     {
       "symbol": "SONAL",
@@ -47757,10 +47749,10 @@
       "symbol": "SSRETAIL",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:60<220"
+        "insufficient_history:1<220"
       ],
       "last_date": "2026-12-21",
-      "bars": 60
+      "bars": 1
     },
     {
       "symbol": "STEAMHOUSE",
@@ -47865,10 +47857,10 @@
       "symbol": "SWASTIKAIN",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:55<220"
+        "insufficient_history:1<220"
       ],
       "last_date": "2026-12-21",
-      "bars": 55
+      "bars": 1
     },
     {
       "symbol": "SWISSMLTRY",
@@ -48011,10 +48003,10 @@
       "symbol": "TONBO",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:40<220"
+        "insufficient_history:1<220"
       ],
       "last_date": "2026-12-21",
-      "bars": 40
+      "bars": 1
     },
     {
       "symbol": "TOYAMSL",
@@ -48083,10 +48075,10 @@
       "symbol": "TRIVENIPT",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:48<220"
+        "insufficient_history:1<220"
       ],
       "last_date": "2026-12-21",
-      "bars": 48
+      "bars": 1
     },
     {
       "symbol": "TURTLEMINT",
@@ -48292,10 +48284,10 @@
       "symbol": "VNL",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:50<220"
+        "insufficient_history:1<220"
       ],
       "last_date": "2026-12-21",
-      "bars": 50
+      "bars": 1
     },
     {
       "symbol": "VOEPL",
@@ -48383,10 +48375,10 @@
       "symbol": "ZETWERK",
       "status": "FAIL",
       "issues": [
-        "insufficient_history:40<220"
+        "insufficient_history:1<220"
       ],
       "last_date": "2026-12-21",
-      "bars": 40
+      "bars": 1
     },
     {
       "symbol": "ZFSTEERING",

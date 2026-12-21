@@ -1,8 +1,8 @@
 # Swing Trade Agent — setups for the session after 2026-12-21
 
-_Generated 2026-12-21 17:43 IST · Universe: Full NSE (2458 stocks) · Capital ₹500,000_
+_Generated 2026-12-21 23:47 IST · Universe: Full NSE (2458 stocks) · Capital ₹500,000_
 
-**Morning run 17:43 IST — setups from the 2026-12-21 close, with live status today**
+**Afternoon run 23:46 IST — PROVISIONAL: today's candle is not final until 15:30**
 
 ## Market regime: 🟡 NEUTRAL (risk × 0.5)
 
@@ -22,15 +22,6 @@ _Generated 2026-12-21 17:43 IST · Universe: Full NSE (2458 stocks) · Capital �
 | 4 | **INDGN** | BUY NOW | Pre-Breakout | — | 715.35 | 726.35 | 740.85 | 694.60 | 4.4% | 789.85 (2R) | 821.60 (3R) | 78 | ₹2,476 | 82 |
 | 5 | **METROPOLIS** | BUY NOW | Breakout | Unconfirmed | 662.80 | 673.40 | 686.85 | 643.60 | 4.4% | 733.00 (2R) | 762.80 (3R) | 83 | ₹2,473 | 82 |
 | 6 | **FSL** | BUY NOW | Pre-Breakout | — | 299.00 | 303.55 | 309.60 | 289.60 | 4.6% | 331.45 (2R) | 345.40 (3R) | 179 | ₹2,497 | 82 |
-
-### Live status today
-
-- **MAXHEALTH** — Not triggered — needs ≥ 1,146.00 (now 1,136.50)
-- **AUROPHARMA** — Not triggered — needs ≥ 1,982.50 (now 1,939.20)
-- **MEESHO** — Not triggered — needs ≥ 279.50 (now 270.60)
-- **INDGN** — Not triggered — needs ≥ 726.35 (now 715.35)
-- **METROPOLIS** — Not triggered — needs ≥ 673.40 (now 662.80)
-- **FSL** — Not triggered — needs ≥ 303.55 (now 299.00)
 
 **Execution rules:** buy-stop at the entry trigger · skip if the open gaps above the “don't chase” price · cancel if not triggered within 2 sessions · exit if T1 isn't hit within 5 sessions · book part at T1, trail the stop to entry.
 
@@ -78,14 +69,14 @@ _Generated 2026-12-21 17:43 IST · Universe: Full NSE (2458 stocks) · Capital �
 | Automobile and Auto Components | +4.1 | 62 | 86 |
 | Consumer Services | +1.4 | 64 | 81 |
 
-## Data quality — 401 excluded
+## Data quality — 400 excluded
 
 - 3BBLACKBIO: insufficient_history:85<220
 - AARNAV: insufficient_history:201<220
 - AASTHA: insufficient_history:116<220
 - ABANSENT: insufficient_history:85<220
 - ABMKNO: insufficient_history:84<220
-- ACEVECTOR: insufficient_history:53<220
+- ACEVECTOR: insufficient_history:1<220
 - ACGL: insufficient_history:85<220
 - ACSTECH: insufficient_history:85<220
 - ADDIND: insufficient_history:84<220
@@ -102,6 +93,6 @@ _Generated 2026-12-21 17:43 IST · Universe: Full NSE (2458 stocks) · Capital �
 - AMBALALSA: insufficient_history:166<220
 
 ---
-Sources: Yahoo Finance (adjusted daily OHLCV, fundamentals, calendar), NSE bhavcopy 2026-12-21 (close cross-check), 1049 clearly illiquid stocks skipped before indicators, pandas-ta-classic indicator confluence
+Sources: Yahoo Finance (adjusted daily OHLCV, fundamentals, calendar), prefetched history + live refresh of 1129 liquid stocks at 23:46:51 IST, NSE bhavcopy 2026-12-21 (close cross-check), 1050 clearly illiquid stocks skipped before indicators, pandas-ta-classic indicator confluence
 
 > Research output only — not investment advice and not an order. Verify prices, results dates and liquidity before trading; size positions to your own risk tolerance.
